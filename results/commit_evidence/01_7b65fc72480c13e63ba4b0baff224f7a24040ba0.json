@@ -1,0 +1,29 @@
+{
+  "sample_id": 1,
+  "repo": "gmeligio/flutter-docker-image",
+  "pr": 443,
+  "sha": "7b65fc72480c13e63ba4b0baff224f7a24040ba0",
+  "parents": [
+    "8a2bca9de07955dc54ee5a32b12fb2fd80a4b0eb"
+  ],
+  "committed_at": "2026-05-10T15:06:20Z",
+  "retrieved_at": "2026-12-09T18:05:45.043336+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/p2-release-windows-image/specs/windows-image-release/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 6
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

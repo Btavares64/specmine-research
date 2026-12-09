@@ -1,0 +1,182 @@
+{
+  "sample_id": 9,
+  "repo": "gaia-react/gaia",
+  "pr": 484,
+  "retrieved_at": "2026-12-09T17:51:38.749839+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-07-01T13:40:18Z",
+    "changed_files": 20,
+    "commits": 3,
+    "head_sha": "ae48c58a38e1824d7ba9d78f45f8a60cb830251d"
+  },
+  "files": [
+    {
+      "filename": ".claude/commands/gaia-spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/skills/gaia/references/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 44,
+      "deletions": 136
+    },
+    {
+      "filename": ".gaia/manifest.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/specs.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/extension.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-renumber.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 7
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/smoke.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 41
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/uat-evidence.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 19
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/v2-validation.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/GAIA Spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/concepts/Task Orchestration.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/decisions/spec-kit Extension Strategy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/dependencies/spec-kit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/index.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1193445c14189d4f1d0cb303ffaa8a13e07a0256",
+      "parents": [
+        "026dd45047c654dd06d53998abd516ca7dae2033"
+      ],
+      "committed_at": "2026-07-01T13:21:35Z"
+    },
+    {
+      "sha": "27a021e71e77299e448c366718d04bf8254931a4",
+      "parents": [
+        "1193445c14189d4f1d0cb303ffaa8a13e07a0256"
+      ],
+      "committed_at": "2026-07-01T13:27:27Z"
+    },
+    {
+      "sha": "ae48c58a38e1824d7ba9d78f45f8a60cb830251d",
+      "parents": [
+        "27a021e71e77299e448c366718d04bf8254931a4"
+      ],
+      "committed_at": "2026-07-01T13:39:46Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

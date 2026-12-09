@@ -1,0 +1,49 @@
+{
+  "sample_id": 43,
+  "repo": "modu-ai/moai-adk",
+  "pr": 921,
+  "retrieved_at": "2026-12-09T17:53:38.117553+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-15T05:33:41Z",
+    "changed_files": 3,
+    "commits": 1,
+    "head_sha": "02a6553c73f1aca24290f707fe33f69973a0491d"
+  },
+  "files": [
+    {
+      "filename": ".moai/specs/SPEC-V3R4-SPECLINT-DEBT-001/progress.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 25,
+      "deletions": 6
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R4-SPECLINT-DEBT-001/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "02a6553c73f1aca24290f707fe33f69973a0491d",
+      "parents": [
+        "0497f62104e7c4421f080700a825c0cf3456182f"
+      ],
+      "committed_at": "2026-05-15T05:23:03Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

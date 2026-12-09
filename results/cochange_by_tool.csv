@@ -1,0 +1,11 @@
+tool,unique_prs,cochange_prs,non_cochange_prs,cochange_pct
+agent_os,4,3,1,75.0
+claude_code,67,52,15,77.61194029850746
+codex,15,15,0,100.0
+conductor,49,36,13,73.46938775510205
+cursor,2,2,0,100.0
+moai,187,84,103,44.919786096256686
+opencode,3,3,0,100.0
+openspec,3523,2922,601,82.94067556060176
+speckit,1482,1193,289,80.49932523616734
+trae,3,3,0,100.0

@@ -1,0 +1,57 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "eba9192bac85be575c1edbe15adb8fb3de7a4f77",
+  "parents": [
+    "59db617edf24653ce16646dc417f58dc7b7d8286"
+  ],
+  "committed_at": "2026-04-26T09:29:24Z",
+  "retrieved_at": "2026-12-09T18:08:12.908436+00:00",
+  "files": [
+    {
+      "filename": ".claude/rules/moai/workflow/spec-workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai/team/run.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai/workflows/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/rules/moai/workflow/spec-workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai/team/run.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai/workflows/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

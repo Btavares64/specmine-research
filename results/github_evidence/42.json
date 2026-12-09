@@ -1,0 +1,343 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "retrieved_at": "2026-12-09T17:53:34.845915+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-14T21:31:15Z",
+    "changed_files": 37,
+    "commits": 9,
+    "head_sha": "d3b15b1d8b0eb01d8de4ec44cee8b1580bb94f98"
+  },
+  "files": [
+    {
+      "filename": ".github/workflows/_electron-build.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0
+    },
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": ".pi/settings.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/architecture.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/faq.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/file-index-electron.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "docs/file-index-shared.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 4
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/proposal.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/proposal.md",
+      "status": "renamed",
+      "additions": 78,
+      "deletions": 29
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/specs/electron-build-pipeline/spec.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/specs/electron-build-pipeline/spec.md",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/specs/windows-git-bash-runtime/spec.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/specs/windows-git-bash-runtime/spec.md",
+      "status": "renamed",
+      "additions": 26,
+      "deletions": 12
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/tasks.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "status": "renamed",
+      "additions": 66,
+      "deletions": 44
+    },
+    {
+      "filename": "openspec/specs/electron-build-pipeline/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 80,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/specs/windows-git-bash-runtime/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 147,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/client/src/components/DiagnosticsSection.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/client/src/components/SettingsPanel.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/forge.config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/_git-version.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/assert-runnable-bundle.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/bundle-server.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/download-git-windows.mjs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 179,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/src/lib/app-menu.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 7
+    },
+    {
+      "filename": "packages/server/src/config-api.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/routes/system-routes.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/server.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/terminal-manager.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/shared/src/__tests__/ensure-bundled-git.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 111,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/__tests__/no-hardcoded-bundled-git-paths.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/__tests__/select-git-source.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/doctor-core.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/binary-lookup.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/shared/src/platform/ensure-bundled-git.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 181,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/git-source.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/select-git-source.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "filename": "qa/tests/10-bundled-git.ps1",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 97,
+      "deletions": 0
+    },
+    {
+      "filename": "qa/tests/run-all.ps1",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e913147d23e4cd4cb951c1435940a580198dc07c",
+      "parents": [
+        "00d8c4d19f5b985ffa6c72c768533ef3af67b059"
+      ],
+      "committed_at": "2026-06-14T20:59:22Z"
+    },
+    {
+      "sha": "d9988fe0132d67f4a599f2ea37067d48c8450d2e",
+      "parents": [
+        "e913147d23e4cd4cb951c1435940a580198dc07c"
+      ],
+      "committed_at": "2026-06-14T20:59:22Z"
+    },
+    {
+      "sha": "e73a16272393dc1bf86ab577cfe1b6bcac72061b",
+      "parents": [
+        "d9988fe0132d67f4a599f2ea37067d48c8450d2e"
+      ],
+      "committed_at": "2026-06-14T20:59:22Z"
+    },
+    {
+      "sha": "f8082d80224934b8a80519eae18caf3f4232dd47",
+      "parents": [
+        "e73a16272393dc1bf86ab577cfe1b6bcac72061b"
+      ],
+      "committed_at": "2026-06-14T20:59:22Z"
+    },
+    {
+      "sha": "26b7dcf19c7b6aec67c0352d041237563a3c512c",
+      "parents": [
+        "f8082d80224934b8a80519eae18caf3f4232dd47"
+      ],
+      "committed_at": "2026-06-14T20:59:22Z"
+    },
+    {
+      "sha": "81f1a8c020e3a691dc4f3ca65dc890b172a04da8",
+      "parents": [
+        "26b7dcf19c7b6aec67c0352d041237563a3c512c"
+      ],
+      "committed_at": "2026-06-14T21:00:00Z"
+    },
+    {
+      "sha": "af147f7f8ba0a92fe476dc226fdd5df4a6f0ee7d",
+      "parents": [
+        "81f1a8c020e3a691dc4f3ca65dc890b172a04da8"
+      ],
+      "committed_at": "2026-06-14T21:00:00Z"
+    },
+    {
+      "sha": "726872920ba4f2f73a37bd06bba36a9ecd4bbb00",
+      "parents": [
+        "af147f7f8ba0a92fe476dc226fdd5df4a6f0ee7d"
+      ],
+      "committed_at": "2026-06-14T21:00:00Z"
+    },
+    {
+      "sha": "d3b15b1d8b0eb01d8de4ec44cee8b1580bb94f98",
+      "parents": [
+        "726872920ba4f2f73a37bd06bba36a9ecd4bbb00"
+      ],
+      "committed_at": "2026-06-14T21:04:10Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

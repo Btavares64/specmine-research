@@ -1,0 +1,70 @@
+{
+  "sample_id": 41,
+  "repo": "liqiongyu/agentpack",
+  "pr": 120,
+  "retrieved_at": "2026-12-09T17:53:32.009016+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-12T15:35:50Z",
+    "changed_files": 6,
+    "commits": 1,
+    "head_sha": "e980de50ba5620d26800956a74f66c1ed2615e82"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-12-add-overlay-rebase/.openspec.yaml",
+      "previous_filename": "openspec/changes/add-overlay-rebase/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-12-add-overlay-rebase/README.md",
+      "previous_filename": "openspec/changes/add-overlay-rebase/README.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-12-add-overlay-rebase/proposal.md",
+      "previous_filename": "openspec/changes/add-overlay-rebase/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-12-add-overlay-rebase/specs/agentpack-cli/spec.md",
+      "previous_filename": "openspec/changes/add-overlay-rebase/specs/agentpack-cli/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-12-add-overlay-rebase/tasks.md",
+      "previous_filename": "openspec/changes/add-overlay-rebase/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/agentpack-cli/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e980de50ba5620d26800956a74f66c1ed2615e82",
+      "parents": [
+        "ec270064ef251abd77b23e42e8d3e4c26bf5a7e0"
+      ],
+      "committed_at": "2026-01-12T15:31:33Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

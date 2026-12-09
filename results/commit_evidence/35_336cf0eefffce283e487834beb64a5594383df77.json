@@ -1,0 +1,29 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "336cf0eefffce283e487834beb64a5594383df77",
+  "parents": [
+    "e6df1b2ec5688e0d3413719226332236224f3668"
+  ],
+  "committed_at": "2026-04-26T09:29:24Z",
+  "retrieved_at": "2026-12-09T18:08:14.654523+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/moai/team/run.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 6
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai/team/run.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 6
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

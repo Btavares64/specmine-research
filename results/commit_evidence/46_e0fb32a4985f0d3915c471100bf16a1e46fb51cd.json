@@ -1,0 +1,169 @@
+{
+  "sample_id": 46,
+  "repo": "kusari-oss/darnit",
+  "pr": 117,
+  "sha": "e0fb32a4985f0d3915c471100bf16a1e46fb51cd",
+  "parents": [
+    "45b5dd1741b46beb1b9d8676a793cd80f879bc95"
+  ],
+  "committed_at": "2026-03-10T20:18:36Z",
+  "retrieved_at": "2026-12-09T18:08:58.270633+00:00",
+  "files": [
+    {
+      "filename": "CLAUDE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "CONTRIBUTING.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 50
+    },
+    {
+      "filename": "GETTING_STARTED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 46
+    },
+    {
+      "filename": "docs/IMPLEMENTATION_GUIDE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/cel-reference.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 233,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/development-workflow.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 150,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/environment-setup.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 156,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/framework-development.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 224,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/implementation-development.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 290,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/testing.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 183,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/getting-started/troubleshooting.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 226,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/tutorials/add-new-control.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 190,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/tutorials/create-new-implementation.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 378,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 79,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/005-getting-started-guide/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 204,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

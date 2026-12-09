@@ -1,0 +1,43 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "b9f3818c13bf7ea6386320d701c719e1c023282f",
+  "parents": [
+    "c4748ca6fbb42720ba7af3af74deeb5b8259e67b"
+  ],
+  "committed_at": "2026-05-06T02:56:26Z",
+  "retrieved_at": "2026-12-09T18:08:00.009493+00:00",
+  "files": [
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/fixture/SPEC-999.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/fixture/pr-body.txt",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/run.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 148,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

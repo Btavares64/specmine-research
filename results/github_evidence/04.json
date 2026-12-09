@@ -1,0 +1,1603 @@
+{
+  "sample_id": 4,
+  "repo": "pyArchimate/pyArchimate",
+  "pr": 84,
+  "retrieved_at": "2026-12-09T17:51:20.914583+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-17T12:01:01Z",
+    "changed_files": 219,
+    "commits": 7,
+    "head_sha": "c41cec024095daad169cbff05fdcd3d19ce4a2a5"
+  },
+  "files": [
+    {
+      "filename": ".devcontainer/post-create.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 2
+    },
+    {
+      "filename": ".pre-commit-config.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/git/commands/speckit.git.remote.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/git/commands/speckit.git.validate.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/feature.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/memory/constitution.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 128,
+      "deletions": 128
+    },
+    {
+      "filename": ".specify/templates/checklist-template.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/templates/tasks-template.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "CLAUDE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/conf.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 22
+    },
+    {
+      "filename": "examples/smoke_test.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "how_to_build.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 44,
+      "deletions": 10
+    },
+    {
+      "filename": "model.ipynb",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 30
+    },
+    {
+      "filename": "poetry.lock",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 115,
+      "deletions": 6
+    },
+    {
+      "filename": "pyproject.toml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2
+    },
+    {
+      "filename": "scripts/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 34
+    },
+    {
+      "filename": "scripts/check_layer_boundaries.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "scripts/extract_archimate_symbols.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 14
+    },
+    {
+      "filename": "specs/001-modularize-model/extraction-plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/001-modularize-model/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/001-modularize-model/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/001-modularize-model/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/002-sonarqube-remediation/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/002-sonarqube-remediation/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/003-ai-documentation/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/P3_NOTATION_SPEC.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 5
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/P3_TASKS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/contracts/business-interaction-element.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/contracts/influence-strength-field-mapping.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 4
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/contracts/relationship-documentation-preservation.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 14
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/contracts/viewpoint-associations.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/004-archimate-spec-compliance/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/contracts/grouping-api.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 3
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/contracts/visual-style-api.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 19
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/005-archimate-notation-support/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/contracts/boolean-handling.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/contracts/documentation-extraction.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 4
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/006-archi-tool-compliance/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/007-fix-writers-bugs/IMPLEMENTATION.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/007-fix-writers-bugs/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/007-fix-writers-bugs/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/008-fix-archimate-format-reading/contracts/api-contract.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/008-fix-archimate-format-reading/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/008-fix-archimate-format-reading/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/008-fix-archimate-format-reading/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-quality-uplift/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 5
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/010-restructure-sphinx-docs/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "specs/011-view-auto-layout/ARCHITECTURE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/011-view-auto-layout/NON_BETA_ROADMAP.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/011-view-auto-layout/RELATIONSHIP_RENDERING_TASKS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "specs/011-view-auto-layout/auto-layout-specifications.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/011-view-auto-layout/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/011-view-auto-layout/contracts/layout-api.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/011-view-auto-layout/contracts/svg-export.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 4
+    },
+    {
+      "filename": "specs/011-view-auto-layout/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/011-view-auto-layout/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/011-view-auto-layout/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/011-view-auto-layout/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/011-view-auto-layout/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/data-model.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/phase2-routing-quality.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/quickstart.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/research.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/013-layout-routing-refactor/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/014-complexity-precommit/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/contracts/public-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 102,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 263,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 104,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 140,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/014-complexity-precommit/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 221,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/PROJECT_CONSTITUTION.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/PROJECT_SPECIFICATION.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/TECHNICAL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 50
+    },
+    {
+      "filename": "src/pyArchimate/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/pyArchimate/constants.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 194,
+      "deletions": 104
+    },
+    {
+      "filename": "src/pyArchimate/element.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 55,
+      "deletions": 50
+    },
+    {
+      "filename": "src/pyArchimate/enums.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "src/pyArchimate/exceptions.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "src/pyArchimate/helpers/parsing.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/logger.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 14
+    },
+    {
+      "filename": "src/pyArchimate/model.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 188,
+      "deletions": 114
+    },
+    {
+      "filename": "src/pyArchimate/readers/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/pyArchimate/readers/_archireader_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 151,
+      "deletions": 146
+    },
+    {
+      "filename": "src/pyArchimate/readers/_arisamlreader_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 129,
+      "deletions": 124
+    },
+    {
+      "filename": "src/pyArchimate/readers/archiReader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 25,
+      "deletions": 25
+    },
+    {
+      "filename": "src/pyArchimate/readers/archimateReader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 131,
+      "deletions": 129
+    },
+    {
+      "filename": "src/pyArchimate/readers/arisAMLreader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": "src/pyArchimate/relationship.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 27
+    },
+    {
+      "filename": "src/pyArchimate/view/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 261,
+      "deletions": 174
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 194,
+      "deletions": 124
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/algorithms/force_directed.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 6
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/algorithms/hierarchical.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 20
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/core.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/export/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/export/svg_export.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 63,
+      "deletions": 49
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/export/symbols/archimate_relationships.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 32
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/export/symbols/archimate_symbols.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 69,
+      "deletions": 68
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/export/symbols/color_palette.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 20
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/format/element_format.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 23
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/layout_engine.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 5
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/routing/label_placement.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/routing/layer_constraints.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 12
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/routing/obstacle_map.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 7
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/routing/orthogonal.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/routing/segment_separation.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 8
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/utils/edge_utils.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 6
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/utils/geometry.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 4
+    },
+    {
+      "filename": "src/pyArchimate/view/layout/utils/graph.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/viewpoint.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/pyArchimate/viewpoint_registry.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 28
+    },
+    {
+      "filename": "src/pyArchimate/writers/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "src/pyArchimate/writers/archiWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 229,
+      "deletions": 194
+    },
+    {
+      "filename": "src/pyArchimate/writers/archimateWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 150,
+      "deletions": 156
+    },
+    {
+      "filename": "src/pyArchimate/writers/csvWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17
+    },
+    {
+      "filename": "src/setup.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 34
+    },
+    {
+      "filename": "tests/features/environment.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 16
+    },
+    {
+      "filename": "tests/features/layout/auto_format_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13
+    },
+    {
+      "filename": "tests/features/layout/auto_layout_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 6
+    },
+    {
+      "filename": "tests/features/layout/customize_layout_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 41,
+      "deletions": 35
+    },
+    {
+      "filename": "tests/features/layout/svg_export_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 156,
+      "deletions": 182
+    },
+    {
+      "filename": "tests/features/steps/business_interaction_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 42,
+      "deletions": 36
+    },
+    {
+      "filename": "tests/features/steps/p3_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 129,
+      "deletions": 131
+    },
+    {
+      "filename": "tests/features/steps/placeholder_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/features/steps/relationship_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 105,
+      "deletions": 122
+    },
+    {
+      "filename": "tests/features/steps/view_duplicate_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 50
+    },
+    {
+      "filename": "tests/features/steps/viewpoint_steps.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 48,
+      "deletions": 47
+    },
+    {
+      "filename": "tests/fixtures/generate_synthetic_model.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 119,
+      "deletions": 64
+    },
+    {
+      "filename": "tests/integration/test_archimate_format_reading.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 55,
+      "deletions": 55
+    },
+    {
+      "filename": "tests/integration/test_archimate_roundtrip.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 85,
+      "deletions": 82
+    },
+    {
+      "filename": "tests/integration/test_config_integration.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/integration/test_format_selection.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 79,
+      "deletions": 79
+    },
+    {
+      "filename": "tests/integration/test_image_preservation_roundtrip.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 8
+    },
+    {
+      "filename": "tests/integration/test_import_hierarchies.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 51,
+      "deletions": 51
+    },
+    {
+      "filename": "tests/integration/test_label_visibility_roundtrip.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "tests/integration/test_layout_api.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/test_layout_round_trip.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/integration/test_layout_route_chain.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 8
+    },
+    {
+      "filename": "tests/integration/test_layout_route_independence.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 11
+    },
+    {
+      "filename": "tests/integration/test_orthogonal_routing_spread.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 8
+    },
+    {
+      "filename": "tests/integration/test_round_trip_fidelity.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 60,
+      "deletions": 65
+    },
+    {
+      "filename": "tests/integration/test_round_trip_grouping.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 87,
+      "deletions": 87
+    },
+    {
+      "filename": "tests/integration/test_round_trip_junctions.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 73,
+      "deletions": 83
+    },
+    {
+      "filename": "tests/integration/test_svg_background.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 52,
+      "deletions": 57
+    },
+    {
+      "filename": "tests/integration/test_svg_export.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 48
+    },
+    {
+      "filename": "tests/integration/test_tutorial.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/test_tutorial_svg_requirements.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 143,
+      "deletions": 133
+    },
+    {
+      "filename": "tests/integration/test_undo_layout.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/integration/test_view_documentation_roundtrip.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 5
+    },
+    {
+      "filename": "tests/integration/test_view_duplicate.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/test_writer_fidelity.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2
+    },
+    {
+      "filename": "tests/legacy_examples/Archi2Aris.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 6
+    },
+    {
+      "filename": "tests/legacy_integration/test_aml_reader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 18
+    },
+    {
+      "filename": "tests/legacy_integration/test_archi_reader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/legacy_unit/readers/test_archimateReader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 41,
+      "deletions": 41
+    },
+    {
+      "filename": "tests/legacy_unit/readers/test_arisAMLreader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/legacy_unit/test_logger.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/legacy_unit/test_pyArchimate.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "tests/legacy_unit/writers/test_archiWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "tests/legacy_unit/writers/test_archimateWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/legacy_unit/writers/test_csvWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/performance/test_performance_benchmarks.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 34
+    },
+    {
+      "filename": "tests/security/test_credential_safety.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/unit/layout/test_archimate_symbols.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 10
+    },
+    {
+      "filename": "tests/unit/layout/test_force_directed.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/layout/test_format.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 16
+    },
+    {
+      "filename": "tests/unit/layout/test_hierarchical.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/unit/layout/test_label_placement.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/unit/layout/test_orthogonal_routing.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/unit/readers/test_archimateReader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 92,
+      "deletions": 82
+    },
+    {
+      "filename": "tests/unit/readers/test_archireader_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/unit/readers/test_legacy_arisAMLreader.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/unit/readers/test_legacy_arisamlreader_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 164,
+      "deletions": 161
+    },
+    {
+      "filename": "tests/unit/test_advanced_queries.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 71,
+      "deletions": 71
+    },
+    {
+      "filename": "tests/unit/test_constants.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/test_element.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 100,
+      "deletions": 74
+    },
+    {
+      "filename": "tests/unit/test_element_grouping.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 122,
+      "deletions": 122
+    },
+    {
+      "filename": "tests/unit/test_file_loading.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 18
+    },
+    {
+      "filename": "tests/unit/test_generate_ai_docs.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/unit/test_geometry.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 10
+    },
+    {
+      "filename": "tests/unit/test_junction_semantics.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 66,
+      "deletions": 66
+    },
+    {
+      "filename": "tests/unit/test_logger.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/test_model_queries.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 105,
+      "deletions": 105
+    },
+    {
+      "filename": "tests/unit/test_parsing_helpers.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/test_relationship.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 130,
+      "deletions": 98
+    },
+    {
+      "filename": "tests/unit/test_segment_separation.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 20
+    },
+    {
+      "filename": "tests/unit/test_view.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 326,
+      "deletions": 288
+    },
+    {
+      "filename": "tests/unit/test_view_duplicate.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/test_viewpoint.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 12
+    },
+    {
+      "filename": "tests/unit/test_visual_style.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 146,
+      "deletions": 161
+    },
+    {
+      "filename": "tests/unit/test_writer_registry.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/view/layout/export/test_svg_utils.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 95,
+      "deletions": 24
+    },
+    {
+      "filename": "tests/unit/view/layout/export/test_svg_zorder.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 28
+    },
+    {
+      "filename": "tests/unit/view/layout/test_auto_layout.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 14
+    },
+    {
+      "filename": "tests/unit/view/layout/test_auto_route.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 24
+    },
+    {
+      "filename": "tests/unit/view/layout/test_obstacle_map.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/unit/view/layout/test_obstacle_map_rebuild.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/view/layout/test_result_warnings.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/unit/writers/test_archiWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 84,
+      "deletions": 81
+    },
+    {
+      "filename": "tests/unit/writers/test_archimateWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 52,
+      "deletions": 42
+    },
+    {
+      "filename": "tests/unit/writers/test_csvWriter.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1d177a73cef513c59ca37419a8af16d4ed80e463",
+      "parents": [
+        "dccb4c876576b0bbd2fade78237ce0a608ddf522"
+      ],
+      "committed_at": "2026-05-17T05:36:58Z"
+    },
+    {
+      "sha": "e39cd7f8ada99389df52f74fd270a58a99fb7db0",
+      "parents": [
+        "1d177a73cef513c59ca37419a8af16d4ed80e463"
+      ],
+      "committed_at": "2026-05-17T05:52:54Z"
+    },
+    {
+      "sha": "71c9cd089429da8ed9df59aed91710abce2227ab",
+      "parents": [
+        "e39cd7f8ada99389df52f74fd270a58a99fb7db0"
+      ],
+      "committed_at": "2026-05-17T06:39:58Z"
+    },
+    {
+      "sha": "db92a112ec59c76b0504c86bc1a501aa70a7397a",
+      "parents": [
+        "71c9cd089429da8ed9df59aed91710abce2227ab"
+      ],
+      "committed_at": "2026-05-17T10:34:32Z"
+    },
+    {
+      "sha": "819c7df594ff5c8b8e4a635b7378d6dfcfb62ebe",
+      "parents": [
+        "db92a112ec59c76b0504c86bc1a501aa70a7397a"
+      ],
+      "committed_at": "2026-05-17T10:47:46Z"
+    },
+    {
+      "sha": "1d15eb7fb6c4ffd514869da47f1e1c6dee17a571",
+      "parents": [
+        "819c7df594ff5c8b8e4a635b7378d6dfcfb62ebe"
+      ],
+      "committed_at": "2026-05-17T11:23:31Z"
+    },
+    {
+      "sha": "c41cec024095daad169cbff05fdcd3d19ce4a2a5",
+      "parents": [
+        "1d15eb7fb6c4ffd514869da47f1e1c6dee17a571"
+      ],
+      "committed_at": "2026-05-17T11:27:59Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

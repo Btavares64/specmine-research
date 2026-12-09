@@ -1,0 +1,157 @@
+{
+  "sample_id": 6,
+  "repo": "alkem-io/client-web",
+  "pr": 9883,
+  "retrieved_at": "2026-12-09T17:51:29.089242+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-17T14:32:54Z",
+    "changed_files": 14,
+    "commits": 5,
+    "head_sha": "84f4e2cb05c9a04432f578ea10fc1f90c02614dc"
+  },
+  "files": [
+    {
+      "filename": "specs/042-crd-space-page/callout-dialog/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "src/crd/forms/callout/FramingChipStrip.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 2
+    },
+    {
+      "filename": "src/crd/forms/callout/FramingChipStrip.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 79,
+      "deletions": 49
+    },
+    {
+      "filename": "src/crd/forms/callout/ResponseTypeChipStrip.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/forms/callout/ResponseTypeChipStrip.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 3
+    },
+    {
+      "filename": "src/crd/i18n/space/space.bg.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/i18n/space/space.de.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/i18n/space/space.en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/i18n/space/space.es.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/i18n/space/space.fr.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/i18n/space/space.nl.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/main/crdPages/space/callout/CalloutFormConnector.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6
+    },
+    {
+      "filename": "src/main/crdPages/templates/CalloutTemplateForm.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 3
+    },
+    {
+      "filename": "src/main/crdPages/templates/useTemplateForms.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "269c847667e01676a3b5773e861b0014b80b24f1",
+      "parents": [
+        "7f5cf863c2abc196767409c952f81e91ca365a97"
+      ],
+      "committed_at": "2026-06-16T13:17:27Z"
+    },
+    {
+      "sha": "e8302dfd4cce7d50632e552334726f06d6b82362",
+      "parents": [
+        "269c847667e01676a3b5773e861b0014b80b24f1",
+        "8e1dbcfd0dc395b1de6032da36f92cf7ec61829b"
+      ],
+      "committed_at": "2026-06-16T13:21:44Z"
+    },
+    {
+      "sha": "8ca9f6033bc7e1b87311bd06da7c03b642f2f8f6",
+      "parents": [
+        "e8302dfd4cce7d50632e552334726f06d6b82362",
+        "13b2eb53ae52c59eaf5844e31aee88648c0ba4c7"
+      ],
+      "committed_at": "2026-06-17T11:31:29Z"
+    },
+    {
+      "sha": "ff4a9d239c03a3a56ee57a32feefcc8e46915e67",
+      "parents": [
+        "8ca9f6033bc7e1b87311bd06da7c03b642f2f8f6",
+        "5b6e24c36458d27b28d7e13ff3f1208dbf3bdbc2"
+      ],
+      "committed_at": "2026-06-17T14:16:15Z"
+    },
+    {
+      "sha": "84f4e2cb05c9a04432f578ea10fc1f90c02614dc",
+      "parents": [
+        "ff4a9d239c03a3a56ee57a32feefcc8e46915e67"
+      ],
+      "committed_at": "2026-06-17T14:30:28Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

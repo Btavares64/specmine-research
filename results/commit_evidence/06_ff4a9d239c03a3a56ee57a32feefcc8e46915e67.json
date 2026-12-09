@@ -1,0 +1,37 @@
+{
+  "sample_id": 6,
+  "repo": "alkem-io/client-web",
+  "pr": 9883,
+  "sha": "ff4a9d239c03a3a56ee57a32feefcc8e46915e67",
+  "parents": [
+    "8ca9f6033bc7e1b87311bd06da7c03b642f2f8f6",
+    "5b6e24c36458d27b28d7e13ff3f1208dbf3bdbc2"
+  ],
+  "committed_at": "2026-06-17T14:16:15Z",
+  "retrieved_at": "2026-12-09T18:06:06.140756+00:00",
+  "files": [
+    {
+      "filename": "src/crd/components/chat/FloatingChatLauncher.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/main/crdPages/unifiedChat/UnifiedChatLauncher.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "src/root.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

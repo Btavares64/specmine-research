@@ -1,0 +1,43 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "248d62fd33d0c90ba8c541836bf7a8759bf4f2a3",
+  "parents": [
+    "f92be66fd54a976662e0e1fa83af8f3b893a082a"
+  ],
+  "committed_at": "2026-04-26T09:29:24Z",
+  "retrieved_at": "2026-12-09T18:08:11.204597+00:00",
+  "files": [
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "filename": ".moai/reports/plan-audit/.gitkeep",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.moai/reports/plan-audit/.gitkeep",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 4,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

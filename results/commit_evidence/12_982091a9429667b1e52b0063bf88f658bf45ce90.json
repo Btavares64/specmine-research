@@ -1,0 +1,22 @@
+{
+  "sample_id": 12,
+  "repo": "gaia-react/gaia",
+  "pr": 300,
+  "sha": "982091a9429667b1e52b0063bf88f658bf45ce90",
+  "parents": [
+    "ddf057b8a45a9f65503f1653a86a5114af4f8f6f"
+  ],
+  "committed_at": "2026-06-04T14:23:45Z",
+  "retrieved_at": "2026-12-09T18:06:17.504207+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/release-notes/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 42,
+      "deletions": 42
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

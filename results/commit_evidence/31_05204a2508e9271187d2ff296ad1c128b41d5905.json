@@ -1,0 +1,99 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "05204a2508e9271187d2ff296ad1c128b41d5905",
+  "parents": [
+    "37be294caba676b44239c484638712a74ff9cb40"
+  ],
+  "committed_at": "2026-05-05T15:59:18Z",
+  "retrieved_at": "2026-12-09T18:07:41.063200+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/gaia/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 200,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 197,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/lint.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 258,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-allocator.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/version-check.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 144,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/clarify-prompts.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 212,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/system-prompt.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/smoke.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 296,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

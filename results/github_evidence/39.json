@@ -1,0 +1,63 @@
+{
+  "sample_id": 39,
+  "repo": "liqiongyu/agentpack",
+  "pr": 685,
+  "retrieved_at": "2026-12-09T17:53:26.380696+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-22T12:00:41Z",
+    "changed_files": 5,
+    "commits": 1,
+    "head_sha": "90b093b6d513774594ff4f497ae1c801b90f3033"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-rollback-tool-module/.openspec.yaml",
+      "previous_filename": "openspec/changes/refactor-mcp-rollback-tool-module/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-rollback-tool-module/README.md",
+      "previous_filename": "openspec/changes/refactor-mcp-rollback-tool-module/README.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-rollback-tool-module/proposal.md",
+      "previous_filename": "openspec/changes/refactor-mcp-rollback-tool-module/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-rollback-tool-module/specs/agentpack-mcp/spec.md",
+      "previous_filename": "openspec/changes/refactor-mcp-rollback-tool-module/specs/agentpack-mcp/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-rollback-tool-module/tasks.md",
+      "previous_filename": "openspec/changes/refactor-mcp-rollback-tool-module/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "90b093b6d513774594ff4f497ae1c801b90f3033",
+      "parents": [
+        "551f018e723018308bf45b253a143bb4101578ca"
+      ],
+      "committed_at": "2026-01-22T11:55:11Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

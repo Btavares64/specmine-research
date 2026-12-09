@@ -1,0 +1,155 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "sha": "a7494b58c43e2141daa30ea40cb83e42354dd708",
+  "parents": [
+    "d244a3bc55b089668c7354d024af38d182b22992"
+  ],
+  "committed_at": "2026-06-09T13:04:19Z",
+  "retrieved_at": "2026-12-09T18:06:43.202965+00:00",
+  "files": [
+    {
+      "filename": "LESSONS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/container.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/merge/ci-watch-fix-loop.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/merge/merge.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/fast-implement.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/implement.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/merge-prompts.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/plan.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/project-memory-section.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 6
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/requirements.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/interactive/feature-context.builder.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/interactive/lifecycle/boot-prompt.resolver.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/102-shep-brain/feature.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/102-shep-brain/tasks.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/integration/infrastructure/di/container-bootstrap.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/merge.node.ci-watch.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/prompts/implement.prompt.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/prompts/project-memory-section.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 69,
+      "deletions": 9
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/interactive/interactive-session.service.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/interactive/lifecycle/boot-prompt.resolver.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 6
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

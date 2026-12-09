@@ -1,0 +1,78 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "ecb705805cf42c3b6d7dfc99c81da8162220c6cb",
+  "parents": [
+    "e7bbd11cba8e0a35fe814f65bf6ebeea04cfce75"
+  ],
+  "committed_at": "2026-04-26T09:29:42Z",
+  "retrieved_at": "2026-12-09T18:08:26.634656+00:00",
+  "files": [
+    {
+      "filename": ".claude/agents/moai/builder-skill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/agents/moai/expert-frontend.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/agents/moai/manager-docs.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/agents/moai/manager-project.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-001/progress.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/template/templates/.claude/agents/moai/builder-skill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/template/templates/.claude/agents/moai/expert-frontend.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/template/templates/.claude/agents/moai/manager-docs.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/template/templates/.claude/agents/moai/manager-project.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

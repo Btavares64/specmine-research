@@ -1,0 +1,57 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "af147f7f8ba0a92fe476dc226fdd5df4a6f0ee7d",
+  "parents": [
+    "81f1a8c020e3a691dc4f3ca65dc890b172a04da8"
+  ],
+  "committed_at": "2026-06-14T21:00:00Z",
+  "retrieved_at": "2026-12-09T18:08:48.099492+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/proposal.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/specs/electron-build-pipeline/spec.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/specs/electron-build-pipeline/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/specs/windows-git-bash-runtime/spec.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/specs/windows-git-bash-runtime/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-14-embed-git-bash-on-windows/tasks.md",
+      "previous_filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/electron-build-pipeline/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 80,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/specs/windows-git-bash-runtime/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 147,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

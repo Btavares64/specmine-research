@@ -1,0 +1,203 @@
+{
+  "sample_id": 25,
+  "repo": "complytime/complyctl",
+  "pr": 496,
+  "retrieved_at": "2026-12-09T17:52:37.431593+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-08T13:28:15Z",
+    "changed_files": 25,
+    "commits": 1,
+    "head_sha": "7b75aa84523fad5117cf9fa9fba1e598295adab6"
+  },
+  "files": [
+    {
+      "filename": "AGENTS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "api/plugin/plugin.proto",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "api/plugin/plugin_grpc.pb.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "cmd/complyctl/cli/cli_test.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 82,
+      "deletions": 6
+    },
+    {
+      "filename": "cmd/complyctl/cli/scan.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 15
+    },
+    {
+      "filename": "cmd/test-provider/main.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 2
+    },
+    {
+      "filename": "internal/complytime/consts.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/doctor/doctor.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 33,
+      "deletions": 1
+    },
+    {
+      "filename": "internal/doctor/doctor_test.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 60,
+      "deletions": 4
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/release-notes.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/specs/envvar-export-trigger/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/envvar-otel-export/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/schemas/unbound-force/schema.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/schemas/unbound-force/templates/design.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/schemas/unbound-force/templates/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/schemas/unbound-force/templates/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/schemas/unbound-force/templates/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/003-complybeacon-export/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/004-providers-repository-split/contracts/provider-sdk.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/e2e/e2e_test.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 103,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/e2e/helpers_test.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "7b75aa84523fad5117cf9fa9fba1e598295adab6",
+      "parents": [
+        "1698b1c82969050c4bcb9f6577e5499d51ccb17a"
+      ],
+      "committed_at": "2026-05-08T13:00:24Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

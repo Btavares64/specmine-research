@@ -1,0 +1,3515 @@
+{
+  "sample_id": 12,
+  "repo": "gaia-react/gaia",
+  "pr": 300,
+  "sha": "4a42a7f6f410eccaa128af7d079a6012f177cead",
+  "parents": [
+    "982091a9429667b1e52b0063bf88f658bf45ce90"
+  ],
+  "committed_at": "2026-06-04T15:15:06Z",
+  "retrieved_at": "2026-12-09T18:06:18.730415+00:00",
+  "files": [
+    {
+      "filename": ".claude/agents/code-review-audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 64,
+      "deletions": 64
+    },
+    {
+      "filename": ".claude/agents/code-review-audit/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/agents/code-review-audit/conform.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/agents/code-review-audit/react-i18next.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude/agents/code-review-audit/tailwind-merge.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/commands/gaia-audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/commands/gaia-fitness.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/commands/gaia-forensics.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/commands/gaia-init.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 43,
+      "deletions": 43
+    },
+    {
+      "filename": ".claude/commands/gaia-plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/commands/gaia-release.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 31
+    },
+    {
+      "filename": ".claude/commands/gaia-spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/commands/health-audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".claude/commands/setup-cloned-gaia-project.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 15
+    },
+    {
+      "filename": ".claude/commands/setup-gaia-ci.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 24
+    },
+    {
+      "filename": ".claude/hooks/audit-stamp-trailer.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".claude/hooks/block-bare-test.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/hooks/block-lockfile-edit.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/hooks/block-main-destructive-git.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude/hooks/block-no-verify.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": ".claude/hooks/block-rm-rf.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/hooks/capture-red-observations.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/hooks/intercept-init.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/hooks/lib/gaia-ci-defer.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/hooks/lib/repo-scope.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/hooks/pr-merge-audit-check.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17
+    },
+    {
+      "filename": ".claude/hooks/telemetry-task-postuse.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/hooks/wiki-session-stop.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/hooks/wiki-squash-autocommits.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude/instructions/add-locale.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": ".claude/instructions/remove-i18n.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 27
+    },
+    {
+      "filename": ".claude/rules/accessibility.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/rules/code-search.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/rules/coding-guidelines.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude/rules/dep-audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/rules/i18n.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/rules/instruction-files.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/rules/knip.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/rules/playwright.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude/rules/pr-merge.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/rules/shell-cwd.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude/rules/state-pattern.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/rules/storybook.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude/rules/wiki-style.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": ".claude/skills/a11y-fixes/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 46
+    },
+    {
+      "filename": ".claude/skills/eslint-fixes/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/skills/gaia-handoff/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/skills/gaia-wiki/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/gaia/references/audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 34
+    },
+    {
+      "filename": ".claude/skills/gaia/references/fitness.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 23
+    },
+    {
+      "filename": ".claude/skills/gaia/references/forensics.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 22
+    },
+    {
+      "filename": ".claude/skills/gaia/references/forensics/capture.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/skills/gaia/references/forensics/redaction.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".claude/skills/gaia/references/forensics/taxonomy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude/skills/gaia/references/handoff.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".claude/skills/gaia/references/pickup.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/skills/gaia/references/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 29
+    },
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 73,
+      "deletions": 73
+    },
+    {
+      "filename": ".claude/skills/gaia/references/wiki.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13
+    },
+    {
+      "filename": ".claude/skills/gaia/references/wiki/consolidate.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 34
+    },
+    {
+      "filename": ".claude/skills/gaia/references/wiki/sync.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 28
+    },
+    {
+      "filename": ".claude/skills/new-component/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude/skills/new-route/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/skills/new-service/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".claude/skills/playwright-cli/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".claude/skills/react-code/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 24
+    },
+    {
+      "filename": ".claude/skills/react-code/references/conform-forms.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/react-code/references/hook-patterns.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 30,
+      "deletions": 30
+    },
+    {
+      "filename": ".claude/skills/react-code/references/translation-patterns.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13
+    },
+    {
+      "filename": ".claude/skills/release-notes/eval/trigger-eval.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/skills/skeleton-loaders/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/tailwind/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": ".claude/skills/tdd/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude/skills/tdd/references/tests-react.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": ".claude/skills/typescript/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 19
+    },
+    {
+      "filename": ".claude/skills/typescript/references/naming-conventions.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": ".claude/skills/typescript/references/zod.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/skills/update-deps/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 26
+    },
+    {
+      "filename": ".claude/skills/update-gaia/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 38,
+      "deletions": 38
+    },
+    {
+      "filename": ".gaia/audit-ci.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/gaia",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 35,
+      "deletions": 35
+    },
+    {
+      "filename": ".gaia/cli/gaia-maintainer",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 38,
+      "deletions": 38
+    },
+    {
+      "filename": ".gaia/cli/health/runbook.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 56,
+      "deletions": 56
+    },
+    {
+      "filename": ".gaia/cli/health/taxonomy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 36
+    },
+    {
+      "filename": ".gaia/cli/package.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/adaptation/__tests__/inject.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17
+    },
+    {
+      "filename": ".gaia/cli/src/adaptation/inject.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/adaptation/profile-reader.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/analytics/__tests__/golden.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/analytics/audit-attest.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/analytics/generator.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/analytics/writer.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/__snapshots__/templates-snapshots.test.ts.snap",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 36
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/audit-template-dogfood.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/cron-decide.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/install-audit-workflow.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/render.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/templates.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/automation/__tests__/workflow-vars.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/automation/cron-decide.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/automation/init-state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/automation/paths.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/read-config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/read-state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/render.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/code-review-audit.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 21
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/gaia-ci-pnpm-audit.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/gaia-ci-update-deps.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/gaia-ci-wiki.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/partials/header.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/templates/workflows/partials/pre-run-skip.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/automation/workflow-vars.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/ci/__tests__/revert.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/ci/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/ci/revert.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/ci/stale-check.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/ci/util/run-process.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/init/bootstrap-env.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/init/configure-automation.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/init/configure-i18n.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/init/finalize.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/init/rename.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/init/resume.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/init/resume.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/init/strip-branding.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/init/util/state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/init/wire-statusline.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/__tests__/config.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/__tests__/display-rule-memory.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/__tests__/purge.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/_internal-assert-memory-rules.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/_internal-write-config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/ask.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/disable.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/display-rule-memory.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/display-rule.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/purge.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/mentorship/status.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/__tests__/articulation-gap.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/__tests__/compute-profile.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/__tests__/intent-clarity-gap.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/profile/__tests__/writer.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/profile/adaptation-map.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/profile/header.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/patterns/intent-clarity-gap.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/profile/patterns/types.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/profile/reader.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/profile/strength.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/profile/writer.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/release/bump.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/release/changelog.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/release/changelog.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/release/commit-and-tag.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/release/commit-and-tag.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/release/manifest.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/release/preflight.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/release/preflight.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": ".gaia/cli/src/release/runtime-deps.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/release/runtime-deps.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/release/scrub.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/barrel.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/component.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/component.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/hook.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/hook.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/route.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/service.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/service.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/scaffold/template.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/automation-config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/automation-state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/cloud-projection.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/envelope.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/local-automation.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/schemas/revert-ledger.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/__tests__/sandbox.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/check-admin.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/check-audit-drift.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/check-drift.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/detect-remote.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/dismiss-personal.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/enable-delete-branch.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/finalize.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/opt-out-team.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/set-secret.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/status.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/util/automation-write.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/util/gh.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/util/local-automation-write.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/util/parse-remote-url.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/verify-run.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/warn-existing-tools.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup-ci/write-tool-mode.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup/__tests__/setup-worktree.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup/link-worktree.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".gaia/cli/src/setup/mark-step.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/setup/util/state-file.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/stderr.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/storage/__tests__/project-id.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/storage/install-id.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/storage/paths.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/storage/project-id.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/__tests__/emit.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/__tests__/parse-trailer.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/__tests__/projection.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/emit.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/ndjson-writer.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/parse-stdin.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/parse-trailer.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/telemetry/projection.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/update-deps/groups.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/update-deps/run.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": ".gaia/cli/src/update-deps/run.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": ".gaia/cli/src/update/merge.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/update/merge.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".gaia/cli/src/update/util/manifest.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/cli/src/update/util/three-way.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/util/atomic-write.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/commit-classify.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/dead-paths.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/diff-size.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/empty-sections.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/frontmatter.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/log-prepend.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/log-prepend.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/near-collisions.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/orphans.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/page-index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/state-bump.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/state-init.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/state.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/sync-land.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/sync-land.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/util/branch.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/util/frontmatter.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/util/git.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/cli/src/wiki/util/wikilinks.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/code-review-audit.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 21
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/gaia-ci-pnpm-audit.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/gaia-ci-update-deps.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/gaia-ci-wiki.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/partials/header.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/templates/workflows/partials/pre-run-skip.yml.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/automation/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/ci-shape/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/ci-shape/composite-actions.smoke.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/ci-shape/revert-flow.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/ci-shape/stale-check.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/profile/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/cli/test-fixtures/profile/build.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/release-exclude",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/release-scrub.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 18
+    },
+    {
+      "filename": ".gaia/scripts/check-updates.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/scripts/create-worktree.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/scripts/link-worktree.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/scripts/read-audit-ci-config.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/scripts/red-ledger/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".gaia/scripts/red-ledger/extract-test-signals.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/scripts/tests/link-worktree.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/scripts/tests/read-audit-ci-config.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/specs.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/statusline/gaia-statusline.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/statusline/preferred-base.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/templates/ci-issues/priority-critical-revert-failed.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/tests/distribution/01-files-present.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/distribution/02-leak-replay.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/distribution/03-marker-strip.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/distribution/04-scaffold-runs.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/distribution/05-clean-env.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".gaia/tests/distribution/06-claude-runs-staged.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/tests/distribution/07-gaia-init-strip-branding.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/tests/distribution/08-gaia-init-cli-sequence.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 16
+    },
+    {
+      "filename": ".gaia/tests/distribution/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 15
+    },
+    {
+      "filename": ".gaia/tests/distribution/diagnostic/claude-auth-in-docker.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 25,
+      "deletions": 25
+    },
+    {
+      "filename": ".gaia/tests/distribution/lib/build-staging.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".gaia/tests/distribution/lib/docker.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/distribution/lib/lib.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/forensics/01-redaction-roundtrip.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/forensics/02-classification-evidence.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/forensics/03-strict-schema.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/forensics/04-write-surface.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/forensics/05-gh-invocation-shape.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/forensics/06-gh-decline-saves-locally.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/forensics/07-gh-not-installed.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/forensics/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/tests/forensics/integration.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 15
+    },
+    {
+      "filename": ".gaia/tests/forensics/lib/redact.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": ".gaia/tests/forensics/run-all.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/forensics/unit.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/tests/hooks/audit-stamp-trailer.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/hooks/block-main-destructive-git.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/hooks/block-no-verify.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/hooks/capture-red-observations.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/hooks/pr-merge-audit-check.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/hooks/red-verify-e2e.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".gaia/tests/lib/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/lib/helpers/tmp-spec-repo.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/lib/run-all.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/lib/spec-allocator-concurrency.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 12
+    },
+    {
+      "filename": ".gaia/tests/lib/spec-folder-layout.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".gaia/tests/lib/with-ledger-lock.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".gaia/tests/observability/serena/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".gaia/tests/smoke/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".gaia/tests/smoke/run-all.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/smoke/telemetry-v1/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 12
+    },
+    {
+      "filename": ".gaia/tests/smoke/telemetry-v1/run.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/smoke/uat-write/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".gaia/tests/smoke/uat-write/run.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-promote/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-promote/run.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/01-meaningful-change.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/02-typo-only-skip.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/03-multi-commit-catchup.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/04-non-claude-merge.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/05-serena-inventory-skip.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".gaia/tests/smoke/wiki-sync/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/actions/gaia-ci-merge-and-watch/action.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".github/actions/gaia-ci-merge-and-watch/lib/render-issue.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".github/actions/gaia-ci-merge-and-watch/lib/wait-for-ci.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".github/actions/gaia-ci-merge-and-watch/lib/wait-for-merge.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/actions/gaia-ci-stale-pr-skip/action.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/audit/check-trailer.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 15
+    },
+    {
+      "filename": ".github/audit/resolve-audit-base.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": ".github/audit/resolve-check-base.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".github/audit/tests/check-trailer.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/audit/tests/repo-scope.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".github/audit/tests/resolve-check-base.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/forensics/apply-fix-prompt.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/forensics/bootstrap-labels.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".github/forensics/check-scope.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/forensics/handlers/handle-already-triaged.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/forensics/handlers/handle-auto-fixable.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".github/forensics/handlers/handle-malformed-body.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".github/forensics/handlers/handle-needs-human.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".github/forensics/handlers/handle-non-issue.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/forensics/parse-issue-body.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".github/forensics/parse-verdict.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".github/forensics/prompt.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".github/forensics/render-prompt.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".github/forensics/run-quality-gate.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".github/forensics/tests/check-scope.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/forensics/tests/handlers.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".github/forensics/tests/parse-issue-body.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".github/forensics/tests/parse-verdict.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": ".github/forensics/tests/render-prompt.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".github/forensics/tests/run-quality-gate.bats",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/audit-ci-tests.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/cli-tests.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/code-review-audit.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 21
+    },
+    {
+      "filename": ".github/workflows/distribution.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/forensics-triage.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": ".github/workflows/tests.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/constitution-check.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/self-review.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec-close.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 18
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/uat-write.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/wiki-promote.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 53,
+      "deletions": 53
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/ledger-update.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-allocator.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 9
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-folderize.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-renumber.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/uat-write.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/version-check.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/with-ledger-lock.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".specify/extensions/gaia/rules/smoke.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".specify/extensions/gaia/rules/uat-divergence.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/clarify-prompts.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 32
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/system-prompt.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-fixme.ts.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-spec.ts.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/smoke-telemetry-v1.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 32
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/smoke.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 25,
+      "deletions": 25
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/uat-evidence.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 63,
+      "deletions": 63
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/v2-validation.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": ".specify/presets/gaia/commands/speckit.specify.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": ".specify/presets/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 49,
+      "deletions": 49
+    },
+    {
+      "filename": "CLAUDE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "CONTRIBUTING.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "app/components/Form/FormError/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/hooks/tests/useDebounce.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/hooks/tests/useTimeout.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/hooks/useBreakpoint.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/routes/_session+/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "app/services/api/utils.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/utils/http.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "doctor.config.jsonc",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "pnpm-workspace.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "test/a11y.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "test/mocks/url.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/components/Form Choices.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/components/Form Field.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/components/Form Layout.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/components/Form Select.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/components/Form Text Inputs.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/components/Form YearMonthDay.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/concepts/API Service Pattern.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/concepts/Accessibility.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/Agentic Design.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/Claude Hooks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 24
+    },
+    {
+      "filename": "wiki/concepts/Claude Integration Conventions.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 26
+    },
+    {
+      "filename": "wiki/concepts/Claude Skills.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/concepts/Code Review Audit Agent.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "wiki/concepts/Code Review Audit CI.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 19
+    },
+    {
+      "filename": "wiki/concepts/Component Testing.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/concepts/ESLint Fixes.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/concepts/Forensics.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/concepts/GAIA Audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/concepts/GAIA Handoff.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/GAIA Init Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/concepts/GAIA Philosophy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/concepts/GAIA Pickup.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/GAIA Plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/concepts/GAIA Spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/concepts/Git Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/concepts/Incremental CI Skipping.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 10
+    },
+    {
+      "filename": "wiki/concepts/PR Merge Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 16
+    },
+    {
+      "filename": "wiki/concepts/Release Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 57,
+      "deletions": 57
+    },
+    {
+      "filename": "wiki/concepts/Serena Integration.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/concepts/Task Orchestration.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "wiki/concepts/Telemetry.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": "wiki/concepts/Test Runner.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/Update Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 20
+    },
+    {
+      "filename": "wiki/concepts/Wiki Consolidate.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/concepts/Wiki Sync.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/decisions/Bundle-time Scrub.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/decisions/CLI-Binary-Split.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/decisions/Claude Integration Fitness.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 40
+    },
+    {
+      "filename": "wiki/decisions/Content Security Policy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/decisions/Dark Mode Modernization.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/decisions/Dispatched-Check Rollup via Polling.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/decisions/DragonScale Opt-Out.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/decisions/Forensics Triage Workflow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 20
+    },
+    {
+      "filename": "wiki/decisions/No Component Library.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/decisions/Quality Gate.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": "wiki/decisions/Thin Routes.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/decisions/Wiki Management.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/decisions/composeStory Pattern.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/decisions/pnpm.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/decisions/spec-kit Extension Strategy.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/dependencies/Chromatic.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/dependencies/Conform.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/dependencies/MSW.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/dependencies/Playwright.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/dependencies/Tailwind.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/dependencies/Vitest.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "wiki/dependencies/gaia-lint.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/dependencies/knip.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/dependencies/spec-kit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/entities/GAIA.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/entities/Steven Sacks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/flows/Language Flow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/flows/Theme Flow.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/index.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 29
+    },
+    {
+      "filename": "wiki/log.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 19
+    },
+    {
+      "filename": "wiki/meta/consolidate-report-2026-05-07.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/meta/consolidate-report-2026-05-08.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/meta/consolidate-report-2026-05-26.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/meta/consolidate-report-2026-06-04.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-04-21.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 23
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-04-26.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 16
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-04-27.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 18
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-01.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 32
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-03.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-04.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-06.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-07.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-06-02.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/modules/CLI Scaffolding.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/modules/Claude Integration.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 28
+    },
+    {
+      "filename": "wiki/modules/Components.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/modules/Folder Structure.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/modules/Form Components.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/modules/MSW Handlers.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "wiki/modules/Middleware.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/modules/Pages.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "wiki/modules/Routing.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/modules/Services.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "wiki/modules/Sessions.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/modules/State.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "wiki/modules/Storybook Stories.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "wiki/modules/Styles.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/modules/Testing.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "wiki/modules/Utils.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/modules/i18n.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/overview.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 23
+    }
+  ],
+  "pages": 5,
+  "status": "complete"
+}

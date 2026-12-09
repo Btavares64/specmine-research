@@ -1,0 +1,56 @@
+{
+  "sample_id": 7,
+  "repo": "liqiongyu/agentpack",
+  "pr": 348,
+  "retrieved_at": "2026-12-09T17:51:32.551164+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-16T08:48:57Z",
+    "changed_files": 4,
+    "commits": 1,
+    "head_sha": "80f5f642fb4d3a5c97caacd39b782ab394f45368"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-status-actionable-output/proposal.md",
+      "previous_filename": "openspec/changes/update-status-actionable-output/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-status-actionable-output/specs/agentpack-cli/spec.md",
+      "previous_filename": "openspec/changes/update-status-actionable-output/specs/agentpack-cli/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-status-actionable-output/tasks.md",
+      "previous_filename": "openspec/changes/update-status-actionable-output/tasks.md",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openspec/specs/agentpack-cli/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 48,
+      "deletions": 3
+    }
+  ],
+  "commits": [
+    {
+      "sha": "80f5f642fb4d3a5c97caacd39b782ab394f45368",
+      "parents": [
+        "0da7874d7f63170d265c6020606cbc12b08566ea"
+      ],
+      "committed_at": "2026-01-16T08:48:19Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

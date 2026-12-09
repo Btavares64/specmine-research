@@ -1,0 +1,134 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "116911b54c3cec7cc6ee6e0a197a278f3072ba71",
+  "parents": [
+    "ecb705805cf42c3b6d7dfc99c81da8162220c6cb"
+  ],
+  "committed_at": "2026-04-26T09:29:45Z",
+  "retrieved_at": "2026-12-09T18:08:27.655088+00:00",
+  "files": [
+    {
+      "filename": ".claude/rules/moai/workflow/context-window-management.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 83,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-context/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-thinking/RETIRED.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/decisions/skill-rename-map.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 91,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-001/progress.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 1
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-001/wave-1.7-report.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/embed_test.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "internal/template/templates/.claude/rules/moai/workflow/context-window-management.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 83,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

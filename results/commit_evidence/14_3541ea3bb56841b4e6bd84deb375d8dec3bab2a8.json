@@ -1,0 +1,36 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "sha": "3541ea3bb56841b4e6bd84deb375d8dec3bab2a8",
+  "parents": [
+    "8df30069c706c970603637e7f1844f977df9c709"
+  ],
+  "committed_at": "2026-06-09T10:53:16Z",
+  "retrieved_at": "2026-12-09T18:06:34.261649+00:00",
+  "files": [
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-empty.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-single-category.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-with-entries.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

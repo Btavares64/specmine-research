@@ -1,0 +1,168 @@
+{
+  "sample_id": 47,
+  "repo": "runtime-env/runtime-env",
+  "pr": 564,
+  "retrieved_at": "2026-12-09T17:53:52.081816+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-01T03:40:03Z",
+    "changed_files": 20,
+    "commits": 1,
+    "head_sha": "7325c21ce1691f11e90712f0bddb21244b76538b"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-dx/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-dx/specs/vite-plugin/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-dx/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-script-tag-validation/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-script-tag-validation/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-script-tag-validation/specs/vite-plugin/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-improve-vite-plugin-script-tag-validation/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-error-reporting/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-error-reporting/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-error-reporting/specs/vite-plugin/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-error-reporting/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-missing-script-log-severity/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-missing-script-log-severity/specs/vite-plugin/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-01-update-vite-plugin-missing-script-log-severity/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/vite-plugin/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 9
+    },
+    {
+      "filename": "packages/vite-plugin/src/build.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 35,
+      "deletions": 6
+    },
+    {
+      "filename": "packages/vite-plugin/src/dev.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 4
+    },
+    {
+      "filename": "packages/vite-plugin/src/preview.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/vite-plugin/src/utils.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 90,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/vite-plugin/src/vitest.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 17
+    }
+  ],
+  "commits": [
+    {
+      "sha": "7325c21ce1691f11e90712f0bddb21244b76538b",
+      "parents": [
+        "0daa58df40a20fbb76d334dadaaa7537711e2aac"
+      ],
+      "committed_at": "2026-01-01T03:35:38Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

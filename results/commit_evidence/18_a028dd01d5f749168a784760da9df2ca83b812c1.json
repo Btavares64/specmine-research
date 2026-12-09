@@ -1,0 +1,71 @@
+{
+  "sample_id": 18,
+  "repo": "Shen-Ming-Hong/singular-blockly",
+  "pr": 76,
+  "sha": "a028dd01d5f749168a784760da9df2ca83b812c1",
+  "parents": [
+    "bca7398297ba9777f15b5fedd12988d3fe961aa8"
+  ],
+  "committed_at": "2026-05-21T12:37:55Z",
+  "retrieved_at": "2026-12-09T18:06:52.543231+00:00",
+  "files": [
+    {
+      "filename": ".github/copilot-instructions.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-blocks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 161,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-postmessage.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 217,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-runtime-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 241,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 307,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 284,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 176,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 159,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

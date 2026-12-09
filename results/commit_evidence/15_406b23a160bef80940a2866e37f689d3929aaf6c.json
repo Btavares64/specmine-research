@@ -1,0 +1,1185 @@
+{
+  "sample_id": 15,
+  "repo": "TencentBlueKing/bk-lite",
+  "pr": 2697,
+  "sha": "406b23a160bef80940a2866e37f689d3929aaf6c",
+  "parents": [
+    "25e6b11394ceb289d104bf8fe788faa8c492719b",
+    "68dbad9194fe56b07bf77f5ef376ba6a9a106f25"
+  ],
+  "committed_at": "2026-04-27T07:26:10Z",
+  "retrieved_at": "2026-12-09T18:06:47.950269+00:00",
+  "files": [
+    {
+      "filename": ".codex/environments/environment.toml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "agents/ansible-executor/service/ansible_runner.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "agents/stargazer/plugins/inputs/config_file/config_file_discover.ps1",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6
+    },
+    {
+      "filename": "agents/stargazer/plugins/inputs/config_file/config_file_discover.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6
+    },
+    {
+      "filename": "agents/stargazer/plugins/inputs/config_file/config_file_info.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 11
+    },
+    {
+      "filename": "agents/stargazer/service/collection_service.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 2
+    },
+    {
+      "filename": "agents/stargazer/tasks/handlers/plugin_handler.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/changes/provider-card-style-unify/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 11
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/specs/request-interceptor-singleton/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/specs/request-method-simplify/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/specs/use-request-hook/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/request-layer-enhance/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 30,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/topology-unified-filter-table/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/topology-unified-filter-table/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/topology-unified-filter-table/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/topology-unified-filter-table/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 76,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/constants/init_data.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/alerts/filters/event.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "server/apps/alerts/nats/nats.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 25
+    },
+    {
+      "filename": "server/apps/alerts/service/k8s_install.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 111,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/support-files/kubernetes-event-exporter/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 205,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/support-files/kubernetes-event-exporter/bk-lite-k8s-event-exporter.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 140,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/support-files/kubernetes-event-exporter/secret.env.template",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/support-files/kubernetes-event-exporter/secret.yaml.template",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 12,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/urls.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/views/__init__.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/views/alert_source.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 169,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/alerts/views/open_api_k8s.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/cmdb/collection/collect_plugin/host.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 107,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/cmdb/collection/plugins/community/host/host.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3
+    },
+    {
+      "filename": "server/apps/cmdb/nats/nats.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 3
+    },
+    {
+      "filename": "server/apps/cmdb/node_configs/ssh/config_file.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 6
+    },
+    {
+      "filename": "server/apps/cmdb/serializers/collect_serializer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 24
+    },
+    {
+      "filename": "server/apps/cmdb/services/collect_service.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 150,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/cmdb/services/config_file_service.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 7
+    },
+    {
+      "filename": "server/apps/cmdb/tasks/celery_tasks.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/cmdb/utils/config_file_path.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/core/views/index_view.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/job_mgmt/services/playbook_execution.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 154,
+      "deletions": 92
+    },
+    {
+      "filename": "server/apps/mlops/utils/mlflow_service.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 16
+    },
+    {
+      "filename": "server/apps/mlops/views/anomaly_detection.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 101,
+      "deletions": 192
+    },
+    {
+      "filename": "server/apps/mlops/views/base.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 114,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/mlops/views/classification.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/mlops/views/image_classification.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/mlops/views/log_clustering.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/mlops/views/object_detection.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/mlops/views/timeseries_predict.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 102,
+      "deletions": 195
+    },
+    {
+      "filename": "server/apps/monitor/constants/monitor_object.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/monitor/management/commands/create_monitor_instance.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/bkpull/etcd/POLICY.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/bkpull/etcd/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 195,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/POLICY.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 123,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/UI.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 184,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/influxdb.child.toml.j2",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/metrics.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 159,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/monitor/support-files/plugins/Telegraf/database/influxdb/policy.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 144,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/operation_analysis/services/import_export/view_sets.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/system_mgmt/management/commands/init_realm_resource.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/system_mgmt/nats_api.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "server/scripts/monitor-manifest.actual-test.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "server/scripts/run_monitor_manifest.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1192,
+      "deletions": 0
+    },
+    {
+      "filename": "server/scripts/templates/mysql_monitor_instance.request.yaml.tpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "server/scripts/templates/mysql_operation_analysis_dashboard.yaml.tpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "spec/design_ui.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "filename": "spec/prd/CMDB/cmdb-prd.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 42,
+      "deletions": 16
+    },
+    {
+      "filename": "web/src/app/alarm/(pages)/integration/detail/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 58,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/alarm/api/integration.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/alarm/components/k8sGuide/index.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 201,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/alarm/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/alarm/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/alarm/types/integration.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/cmdb/(pages)/assetData/detail/baseInfo/list.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/cmdb/(pages)/assetData/detail/configFiles/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/cmdb/(pages)/assetManage/autoDiscovery/collection/profess/components/configFileTask.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 19
+    },
+    {
+      "filename": "web/src/app/cmdb/constants/professCollection.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/job/api/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/log/(pages)/analysis/dashBoard/components/chartLegend.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "web/src/app/log/(pages)/analysis/dashBoard/components/widgetWrapper.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/log/(pages)/analysis/dashBoard/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 132,
+      "deletions": 24
+    },
+    {
+      "filename": "web/src/app/log/(pages)/analysis/dashBoard/widgets/comPie.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 8
+    },
+    {
+      "filename": "web/src/app/log/(pages)/analysis/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/log/hooks/analysis/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/log/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/log/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/log/types/analysis.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/mlops/api/task.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/mlops/components/TrainTaskDrawer.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 7
+    },
+    {
+      "filename": "web/src/app/mlops/components/TrainTaskHistory.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 6
+    },
+    {
+      "filename": "web/src/app/mlops/components/algorithm-detail/DatasetReleaseList.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/mlops/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/mlops/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/mlops/types/task.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 13
+    },
+    {
+      "filename": "web/src/app/monitor/hooks/integration/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/monitor/hooks/integration/objects/database/influxdb.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/monitor/hooks/integration/objects/middleware/etcd.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 6
+    },
+    {
+      "filename": "web/src/app/monitor/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/monitor/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/components/chartLegend.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 30,
+      "deletions": 67
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/components/widgetWrapper.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 20
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/widgets/comBar.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/widgets/comLine.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/widgets/comPie.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/widgets/comSingle.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 38,
+      "deletions": 5
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/dashBoard/widgets/comTable.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/components/chartNode.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 64,
+      "deletions": 15
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/components/toolbar.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/hooks/useGraphData.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 145,
+      "deletions": 30
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/hooks/useGraphOperations.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 88,
+      "deletions": 47
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 260,
+      "deletions": 16
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/utils/localeStore.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/ops-analysis/(pages)/view/topology/utils/namespaceUtils.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 241,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/ops-analysis/components/unifiedFilter/filterOptionsModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/ops-analysis/components/unifiedFilter/unifiedFilterConfigModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/ops-analysis/hooks/useUnifiedFilter.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/ops-analysis/types/topology.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/chunkPreviewModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/customQAForm.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/customTextForm.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/extractionStep.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/preprocessStep.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/qaPairForm.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/documents/modify/webLinkForm.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/layout.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/detail/settings/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/knowledge/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/settings/manage/quotaModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/skill/detail/rules/modifyRuleModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/skill/detail/rules/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/skill/detail/settings/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/studio/detail/layout.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/studio/detail/logInfo/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/studio/detail/settings/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "web/src/app/opspilot/(pages)/tool/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "web/src/app/opspilot/components/chatflow/NodeConfigDrawer.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/components/chatflow/components/CronEditor.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/components/custom-chat/actions.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/components/entity-card/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/components/knowledge/knowledgeGraphPage.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/components/knowledge/tableColumns.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/components/provider/configModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/opspilot/components/provider/skeleton.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/opspilot/components/provider/vendorBasicInfo.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/opspilot/components/provider/vendorCardGrid.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 74,
+      "deletions": 105
+    },
+    {
+      "filename": "web/src/app/opspilot/components/provider/vendorModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/opspilot/components/studio/chatflowSettings.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/opspilot/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 46
+    },
+    {
+      "filename": "web/src/app/opspilot/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 46
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/application/manage/data/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/application/manage/layout.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/application/manage/menu/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/application/manage/role/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/security/operation-logs/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "web/src/app/system-manager/(pages)/user/structure/userModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/system-manager/components/channel/channelModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "web/src/app/system-manager/components/security/authSourceFormConfig.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "web/src/app/system-manager/components/security/loginLogs.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/system-manager/components/user/permissionModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/system-manager/locales/en.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 28
+    },
+    {
+      "filename": "web/src/app/system-manager/locales/zh.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 28
+    },
+    {
+      "filename": "web/src/components/custom-table/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/hooks/useRequest.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/utils/request.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 74,
+      "deletions": 77
+    }
+  ],
+  "pages": 2,
+  "status": "complete"
+}

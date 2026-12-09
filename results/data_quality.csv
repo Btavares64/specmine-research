@@ -1,0 +1,38 @@
+check,count
+pull_requests rows,5335
+pull_requests rows with null or blank key,0
+pr_files rows,288267
+pr_files rows with null or blank key,0
+spec_files rows,28583
+spec_files rows with null or blank key,0
+spec_links rows,261032
+spec_links rows with null or blank key,0
+spec_file_commits rows,42376
+spec_file_commits rows with null or blank key,0
+"PR file rows without PR parent (repo, PR)",0
+PR file rows without tool-specific PR parent,0
+Spec links without spec parent,0
+Spec commit rows without spec parent,0
+Unparseable or missing creation dates,0
+Merged rows with unparseable or missing merge dates,0
+Rows merged before creation,0
+Extra PR rows by repo and PR,13
+Exact duplicate PR rows,0
+"Extra file rows by repo, PR and path",1150
+"Extra file rows by repo, PR, path and tool",0
+Exact duplicate file rows,0
+Distinct repeated file keys,880
+Repeated file keys spanning multiple tools,880
+Repeated file keys with within-tool repetition,0
+Repeated file keys with conflicting spec_values,22
+Repeated file keys with conflicting code_values,0
+Repeated file keys with conflicting status_values,0
+Repeated file keys with conflicting addition_values,0
+Repeated file keys with conflicting deletion_values,0
+File rows with nonbinary is_spec,0
+File rows with nonbinary is_code,0
+File rows labeled both spec and code,0
+PR rows without file records,0
+Matched PR rows with differing n_spec_files,0
+Matched PR rows with differing n_code_files,1
+Matched PR rows with differing n_files,7

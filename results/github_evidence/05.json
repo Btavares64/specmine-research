@@ -1,0 +1,56 @@
+{
+  "sample_id": 5,
+  "repo": "liqiongyu/agentpack",
+  "pr": 460,
+  "retrieved_at": "2026-12-09T17:51:26.240325+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-19T05:24:58Z",
+    "changed_files": 4,
+    "commits": 1,
+    "head_sha": "ff3dd58dff71bec6e11d120ddaaeb26d6957e2a0"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-19-add-docs-index-entrypoint/proposal.md",
+      "previous_filename": "openspec/changes/add-docs-index-entrypoint/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-19-add-docs-index-entrypoint/specs/agentpack-cli/spec.md",
+      "previous_filename": "openspec/changes/add-docs-index-entrypoint/specs/agentpack-cli/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-19-add-docs-index-entrypoint/tasks.md",
+      "previous_filename": "openspec/changes/add-docs-index-entrypoint/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/agentpack-cli/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "ff3dd58dff71bec6e11d120ddaaeb26d6957e2a0",
+      "parents": [
+        "0fb21b08fb63f22560c78b9ce948d82e7ab2eef3"
+      ],
+      "committed_at": "2026-01-19T05:19:32Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

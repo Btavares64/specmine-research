@@ -1,0 +1,42 @@
+{
+  "sample_id": 26,
+  "repo": "theoden8/webspace_app",
+  "pr": 387,
+  "retrieved_at": "2026-12-09T17:52:40.924424+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-30T11:07:00Z",
+    "changed_files": 2,
+    "commits": 1,
+    "head_sha": "e307273e359ffb9828a5eed28083c6d79c25cf01"
+  },
+  "files": [
+    {
+      "filename": "android/app/src/main/kotlin/org/codeberg/theoden8/webspace/MainActivity.kt",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/home-shortcut/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e307273e359ffb9828a5eed28083c6d79c25cf01",
+      "parents": [
+        "4bc4de051a41f6621eee857c055d6080e0357c87"
+      ],
+      "committed_at": "2026-05-30T10:15:46Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

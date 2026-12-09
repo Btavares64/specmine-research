@@ -1,0 +1,22 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "726872920ba4f2f73a37bd06bba36a9ecd4bbb00",
+  "parents": [
+    "af147f7f8ba0a92fe476dc226fdd5df4a6f0ee7d"
+  ],
+  "committed_at": "2026-06-14T21:00:00Z",
+  "retrieved_at": "2026-12-09T18:08:48.954157+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows/spike-git-bash.yml",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 160
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

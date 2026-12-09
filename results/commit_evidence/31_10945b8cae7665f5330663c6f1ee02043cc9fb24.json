@@ -1,0 +1,43 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "10945b8cae7665f5330663c6f1ee02043cc9fb24",
+  "parents": [
+    "71c9d27b55875acd756ef85bb8b7e1df2ba03b20"
+  ],
+  "committed_at": "2026-05-06T02:53:13Z",
+  "retrieved_at": "2026-12-09T18:07:56.319097+00:00",
+  "files": [
+    {
+      "filename": ".specify/extensions/gaia/commands/uat-write.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/uat-write.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 481,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-fixme.ts.tmpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-spec.ts.tmpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

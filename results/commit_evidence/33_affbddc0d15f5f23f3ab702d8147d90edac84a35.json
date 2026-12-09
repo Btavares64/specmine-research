@@ -1,0 +1,57 @@
+{
+  "sample_id": 33,
+  "repo": "Kulitorum/Decenza",
+  "pr": 1425,
+  "sha": "affbddc0d15f5f23f3ab702d8147d90edac84a35",
+  "parents": [
+    "22442496c96f64d243fa564f69912c5846b1ffa6"
+  ],
+  "committed_at": "2026-07-06T17:18:10Z",
+  "retrieved_at": "2026-12-09T18:08:07.686524+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/.openspec.yaml",
+      "previous_filename": "openspec/changes/restore-live-milk-weigh/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/design.md",
+      "previous_filename": "openspec/changes/restore-live-milk-weigh/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/proposal.md",
+      "previous_filename": "openspec/changes/restore-live-milk-weigh/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/specs/live-milk-readout/spec.md",
+      "previous_filename": "openspec/changes/restore-live-milk-weigh/specs/live-milk-readout/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/tasks.md",
+      "previous_filename": "openspec/changes/restore-live-milk-weigh/tasks.md",
+      "status": "renamed",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "openspec/specs/live-milk-readout/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

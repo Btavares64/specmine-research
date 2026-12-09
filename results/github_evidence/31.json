@@ -1,0 +1,771 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "retrieved_at": "2026-12-09T17:52:57.065196+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-06T04:08:31Z",
+    "changed_files": 84,
+    "commits": 23,
+    "head_sha": "d123d012f22e1e503953c23106a9b263b5435c48"
+  },
+  "files": [
+    {
+      "filename": ".claude-tests/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude-tests/observability/serena/README.md",
+      "previous_filename": ".claude-tests/smoke/serena/README.md",
+      "status": "renamed",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude-tests/observability/serena/usage_scan.py",
+      "previous_filename": ".claude-tests/smoke/serena/usage_scan.py",
+      "status": "renamed",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": ".claude-tests/smoke/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 11
+    },
+    {
+      "filename": ".claude-tests/smoke/run-all.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 4
+    },
+    {
+      "filename": ".claude-tests/smoke/uat-write/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/uat-write/fixture/SPEC-099.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/uat-write/run.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 433,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/fixture/SPEC-999.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/fixture/pr-body.txt",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-promote/run.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 148,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude-tests/smoke/wiki-sync/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/commands/gaia-init.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/commands/gaia-release.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/commands/wiki-lint.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13
+    },
+    {
+      "filename": ".claude/instructions/add-locale.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": ".claude/instructions/remove-i18n.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/rules/smoke-harness-convention.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 30,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/rules/uat-divergence.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/gaia/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 206,
+      "deletions": 0
+    },
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/constitution-check.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/lint.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/self-review.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 86,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec-close.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/uat-write.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/wiki-promote.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 313,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/extension.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 88,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 152,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/lint.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 258,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-allocator.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/uat-write.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 481,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/version-check.sh",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 172,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/clarify-prompts.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 212,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/system-prompt.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-fixme.ts.tmpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/templates/uat-spec.ts.tmpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/smoke.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 316,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/uat-evidence.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 233,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/test/v2-validation.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 220,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/presets/gaia/commands/speckit.specify.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/presets/gaia/preset.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/presets/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "CLAUDE.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "CODE_OF_CONDUCT.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 12
+    },
+    {
+      "filename": "CONTRIBUTING.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "filename": "app/components/Button/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Errors/ErrorStack/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "app/components/Errors/ErrorStack/tests/index.stories.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Errors/RootErrorBoundary/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Checkbox/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldLabel/FieldExtra/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldLabel/FieldRequiredText/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldStatus/FieldDescription/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldStatus/FieldError/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldStatus/MaxLength/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/Field/FieldStatus/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Form/InputRadio/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/LanguageSelect/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/LinkButton/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/Toast/ToastNotification/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "app/pages/Public/IndexPage/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "app/routes/resources+/theme-switch.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "app/styles/tailwind.css",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/.state.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "wiki/components/Form Choices.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "wiki/concepts/Claude Hooks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/concepts/ESLint Fixes.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "wiki/concepts/GAIA Audit.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "filename": "wiki/concepts/GAIA Spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": "wiki/concepts/Wiki Sync.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/decisions/spec-kit Extension Strategy.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "filename": "wiki/dependencies/spec-kit.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "wiki/index.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/log.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-03.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/meta/lint-report-2026-05-04.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "wiki/overview.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "dc7e8d5006005072e3ee439fd49f89bd0ec6511d",
+      "parents": [
+        "ebaf083b148df33e7c26ac974e431059fa1ef28a"
+      ],
+      "committed_at": "2026-05-05T15:58:05Z"
+    },
+    {
+      "sha": "37be294caba676b44239c484638712a74ff9cb40",
+      "parents": [
+        "dc7e8d5006005072e3ee439fd49f89bd0ec6511d"
+      ],
+      "committed_at": "2026-05-05T15:58:08Z"
+    },
+    {
+      "sha": "05204a2508e9271187d2ff296ad1c128b41d5905",
+      "parents": [
+        "37be294caba676b44239c484638712a74ff9cb40"
+      ],
+      "committed_at": "2026-05-05T15:59:18Z"
+    },
+    {
+      "sha": "22fbcc0225d7cd634bba3d72e8e44435ea4634f0",
+      "parents": [
+        "05204a2508e9271187d2ff296ad1c128b41d5905"
+      ],
+      "committed_at": "2026-05-05T16:06:13Z"
+    },
+    {
+      "sha": "d5f7b6d98ee89d778425e3c7d0da48055423aec1",
+      "parents": [
+        "22fbcc0225d7cd634bba3d72e8e44435ea4634f0"
+      ],
+      "committed_at": "2026-05-05T16:11:58Z"
+    },
+    {
+      "sha": "24f694b098ba2a2481bba820e6382f09bed2c6d5",
+      "parents": [
+        "d5f7b6d98ee89d778425e3c7d0da48055423aec1"
+      ],
+      "committed_at": "2026-05-05T16:14:05Z"
+    },
+    {
+      "sha": "ef53be14755b1ae29862aee5dae4be8fb01ff456",
+      "parents": [
+        "24f694b098ba2a2481bba820e6382f09bed2c6d5"
+      ],
+      "committed_at": "2026-05-05T16:16:29Z"
+    },
+    {
+      "sha": "84e1a6d43bb813a75b89b60e48f92e5035112a29",
+      "parents": [
+        "ef53be14755b1ae29862aee5dae4be8fb01ff456"
+      ],
+      "committed_at": "2026-05-06T01:29:54Z"
+    },
+    {
+      "sha": "2e5ef3bee3abf9ce646f8b37d88016c29953508f",
+      "parents": [
+        "84e1a6d43bb813a75b89b60e48f92e5035112a29"
+      ],
+      "committed_at": "2026-05-06T01:43:24Z"
+    },
+    {
+      "sha": "4d7a979f133ebd97bbd9e27345a0d19f92ecf893",
+      "parents": [
+        "2e5ef3bee3abf9ce646f8b37d88016c29953508f"
+      ],
+      "committed_at": "2026-05-06T01:47:59Z"
+    },
+    {
+      "sha": "3cb80a6fa5375e34d845dca055ed371f53d118e8",
+      "parents": [
+        "4d7a979f133ebd97bbd9e27345a0d19f92ecf893"
+      ],
+      "committed_at": "2026-05-06T02:01:11Z"
+    },
+    {
+      "sha": "cfed5a525a8e9b5f348ade73f854d886f56d86dd",
+      "parents": [
+        "3cb80a6fa5375e34d845dca055ed371f53d118e8"
+      ],
+      "committed_at": "2026-05-06T02:40:49Z"
+    },
+    {
+      "sha": "ce9ced29ba47760742d9e15ac0797c935f5a415c",
+      "parents": [
+        "cfed5a525a8e9b5f348ade73f854d886f56d86dd"
+      ],
+      "committed_at": "2026-05-06T02:42:00Z"
+    },
+    {
+      "sha": "d7a0aa654b2ec38c42bd478515ea975883efa5de",
+      "parents": [
+        "ce9ced29ba47760742d9e15ac0797c935f5a415c"
+      ],
+      "committed_at": "2026-05-06T02:44:11Z"
+    },
+    {
+      "sha": "71c9d27b55875acd756ef85bb8b7e1df2ba03b20",
+      "parents": [
+        "d7a0aa654b2ec38c42bd478515ea975883efa5de"
+      ],
+      "committed_at": "2026-05-06T02:52:17Z"
+    },
+    {
+      "sha": "10945b8cae7665f5330663c6f1ee02043cc9fb24",
+      "parents": [
+        "71c9d27b55875acd756ef85bb8b7e1df2ba03b20"
+      ],
+      "committed_at": "2026-05-06T02:53:13Z"
+    },
+    {
+      "sha": "3cee28d7ef3bc73d2433a811a72e122959431bf8",
+      "parents": [
+        "10945b8cae7665f5330663c6f1ee02043cc9fb24"
+      ],
+      "committed_at": "2026-05-06T02:53:47Z"
+    },
+    {
+      "sha": "c4748ca6fbb42720ba7af3af74deeb5b8259e67b",
+      "parents": [
+        "3cee28d7ef3bc73d2433a811a72e122959431bf8"
+      ],
+      "committed_at": "2026-05-06T02:55:07Z"
+    },
+    {
+      "sha": "b9f3818c13bf7ea6386320d701c719e1c023282f",
+      "parents": [
+        "c4748ca6fbb42720ba7af3af74deeb5b8259e67b"
+      ],
+      "committed_at": "2026-05-06T02:56:26Z"
+    },
+    {
+      "sha": "6a2be93bce19e332b0c8140213e3d59fb2174a46",
+      "parents": [
+        "b9f3818c13bf7ea6386320d701c719e1c023282f"
+      ],
+      "committed_at": "2026-05-06T02:58:41Z"
+    },
+    {
+      "sha": "c40fe5a97516624c71eaf17009a3408d6572d570",
+      "parents": [
+        "6a2be93bce19e332b0c8140213e3d59fb2174a46"
+      ],
+      "committed_at": "2026-05-06T04:01:29Z"
+    },
+    {
+      "sha": "57671bf0888772b5bb4e052bf73b56342b4bc721",
+      "parents": [
+        "c40fe5a97516624c71eaf17009a3408d6572d570"
+      ],
+      "committed_at": "2026-05-06T04:06:19Z"
+    },
+    {
+      "sha": "d123d012f22e1e503953c23106a9b263b5435c48",
+      "parents": [
+        "6a2be93bce19e332b0c8140213e3d59fb2174a46",
+        "57671bf0888772b5bb4e052bf73b56342b4bc721"
+      ],
+      "committed_at": "2026-05-06T04:08:14Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

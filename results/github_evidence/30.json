@@ -1,0 +1,245 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "retrieved_at": "2026-12-09T17:52:53.506264+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-04-23T23:36:05Z",
+    "changed_files": 16,
+    "commits": 16,
+    "head_sha": "c8363f1690c66580ce728134f40a75a9c3ef94ab"
+  },
+  "files": [
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/check_actor_trust.inline.js",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/check_duplicate_pr.inline.js",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/finalize_gate.inline.js",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/qualify_trigger.inline.js",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/code-factory-issue/workflow.md.tmpl",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 199,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/lib/code-factory-issue.js",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/lib/code-factory-issue.test.mjs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 362,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/manifest.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows/code-factory-issue.lock.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2852,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows/code-factory-issue.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 884,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/.openspec.yaml",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/design.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/proposal.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/specs/ci-code-factory-issue-intake/spec.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/specs/ci-code-factory-issue-intake/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/tasks.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/tasks.md",
+      "status": "renamed",
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "filename": "openspec/specs/ci-code-factory-issue-intake/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "7acc60c4fe8906a1ca199288828064445b95492f",
+      "parents": [
+        "7b063e40c41675d81660e7e6cc2d705863cdb38c"
+      ],
+      "committed_at": "2026-04-23T04:17:51Z"
+    },
+    {
+      "sha": "331cccd647555befe011057d6adaf57ef4124778",
+      "parents": [
+        "7acc60c4fe8906a1ca199288828064445b95492f"
+      ],
+      "committed_at": "2026-04-23T04:23:24Z"
+    },
+    {
+      "sha": "7ee7f4b4de7149adc3d71a7007020f254ee15fac",
+      "parents": [
+        "331cccd647555befe011057d6adaf57ef4124778"
+      ],
+      "committed_at": "2026-04-23T04:24:06Z"
+    },
+    {
+      "sha": "9c57ea09cb7009c5836ac435a4d805d8ff1fae7c",
+      "parents": [
+        "7ee7f4b4de7149adc3d71a7007020f254ee15fac"
+      ],
+      "committed_at": "2026-04-23T04:26:15Z"
+    },
+    {
+      "sha": "4bd65a7bfbfeb22463f8af771a45bd3e413c2844",
+      "parents": [
+        "9c57ea09cb7009c5836ac435a4d805d8ff1fae7c"
+      ],
+      "committed_at": "2026-04-23T04:26:29Z"
+    },
+    {
+      "sha": "16c3be9614aa9d467159c5e70e206ee4cd37ef1b",
+      "parents": [
+        "4bd65a7bfbfeb22463f8af771a45bd3e413c2844"
+      ],
+      "committed_at": "2026-04-23T04:27:40Z"
+    },
+    {
+      "sha": "e0add104ea0e51f50aadc6bea994a2d13c707c7c",
+      "parents": [
+        "16c3be9614aa9d467159c5e70e206ee4cd37ef1b"
+      ],
+      "committed_at": "2026-04-23T05:02:03Z"
+    },
+    {
+      "sha": "f48359ce420519960abc215971b6a0af52f55bba",
+      "parents": [
+        "e0add104ea0e51f50aadc6bea994a2d13c707c7c"
+      ],
+      "committed_at": "2026-04-23T05:27:35Z"
+    },
+    {
+      "sha": "1f60aa5ae0ddae6eea4ad003e66f232945fe72a1",
+      "parents": [
+        "f48359ce420519960abc215971b6a0af52f55bba"
+      ],
+      "committed_at": "2026-04-23T05:27:53Z"
+    },
+    {
+      "sha": "f82a1e018315d74251000195850e0c80f263cc25",
+      "parents": [
+        "1f60aa5ae0ddae6eea4ad003e66f232945fe72a1"
+      ],
+      "committed_at": "2026-04-23T06:04:46Z"
+    },
+    {
+      "sha": "1e5d785a3301894dfd7f74d67c7057892e03fb04",
+      "parents": [
+        "f82a1e018315d74251000195850e0c80f263cc25"
+      ],
+      "committed_at": "2026-04-23T06:04:49Z"
+    },
+    {
+      "sha": "d77c4c06d31078df314dc88158865dd3c77e5526",
+      "parents": [
+        "1e5d785a3301894dfd7f74d67c7057892e03fb04"
+      ],
+      "committed_at": "2026-04-23T23:19:40Z"
+    },
+    {
+      "sha": "60f4a983e90f08920a271875dd68efbc8e19a015",
+      "parents": [
+        "d77c4c06d31078df314dc88158865dd3c77e5526"
+      ],
+      "committed_at": "2026-04-23T23:19:40Z"
+    },
+    {
+      "sha": "9d3c087f3c064a225b9bc2c5c491c19e018cf436",
+      "parents": [
+        "60f4a983e90f08920a271875dd68efbc8e19a015"
+      ],
+      "committed_at": "2026-04-23T23:26:23Z"
+    },
+    {
+      "sha": "308e532a23a7452be2bcc3bcac87cee9f9a4c78a",
+      "parents": [
+        "9d3c087f3c064a225b9bc2c5c491c19e018cf436"
+      ],
+      "committed_at": "2026-04-23T23:26:47Z"
+    },
+    {
+      "sha": "c8363f1690c66580ce728134f40a75a9c3ef94ab",
+      "parents": [
+        "308e532a23a7452be2bcc3bcac87cee9f9a4c78a"
+      ],
+      "committed_at": "2026-04-23T23:27:47Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 6,
+  "repo": "alkem-io/client-web",
+  "pr": 9883,
+  "sha": "84f4e2cb05c9a04432f578ea10fc1f90c02614dc",
+  "parents": [
+    "ff4a9d239c03a3a56ee57a32feefcc8e46915e67"
+  ],
+  "committed_at": "2026-06-17T14:30:28Z",
+  "retrieved_at": "2026-12-09T18:06:07.263685+00:00",
+  "files": [
+    {
+      "filename": "specs/042-crd-space-page/callout-dialog/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "src/crd/forms/callout/FramingChipStrip.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/forms/callout/FramingChipStrip.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 11
+    },
+    {
+      "filename": "src/crd/forms/callout/ResponseTypeChipStrip.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": "src/crd/forms/callout/ResponseTypeChipStrip.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 7
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

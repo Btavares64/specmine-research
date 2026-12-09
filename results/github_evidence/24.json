@@ -1,0 +1,343 @@
+{
+  "sample_id": 24,
+  "repo": "Soju06/codex-lb",
+  "pr": 854,
+  "retrieved_at": "2026-12-09T17:52:34.053660+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-07T08:30:20Z",
+    "changed_files": 31,
+    "commits": 15,
+    "head_sha": "6dce01a4fd898b0ff0a65d017bfd63159f3373d6"
+  },
+  "files": [
+    {
+      "filename": ".all-contributorsrc",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "app/dependencies.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "app/main.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/__init__.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/api.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/repository.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 218,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/schemas.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/service.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 92,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/App.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/components/layout/app-header.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/api.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/cost-per-day-chart.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/daily-detail-table.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/model-distribution-donut.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-filters.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-filters.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-page.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 186,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 156,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-summary-cards.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/tokens-per-day-chart.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/date.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/date.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/hooks/use-reports.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/schemas.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/add-reports-page/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/add-reports-page/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/add-reports-page/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/add-reports-page/specs/frontend-architecture/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/add-reports-page/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/test_reports_api.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 523,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1e63823fac8d4553832d2dd6d4b9bf5656fb90fc",
+      "parents": [
+        "581322e42e3b9efbb8c4c2f22dba8cf31f1a57e4"
+      ],
+      "committed_at": "2026-06-04T18:24:45Z"
+    },
+    {
+      "sha": "7fdd0beef383c2cc36e9dbd24845cfb1b76f07e8",
+      "parents": [
+        "1e63823fac8d4553832d2dd6d4b9bf5656fb90fc"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "36ba9b2ea58b66d3ef3a20e449202a88d36dc0cf",
+      "parents": [
+        "7fdd0beef383c2cc36e9dbd24845cfb1b76f07e8"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "cc5872c6cee384677dbab8975915008808b43d42",
+      "parents": [
+        "36ba9b2ea58b66d3ef3a20e449202a88d36dc0cf"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "68533c7c35eae313e05f41b00f4793f0460042e6",
+      "parents": [
+        "cc5872c6cee384677dbab8975915008808b43d42"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "01836012751ddbcd70e1b548dc99e3c933317a0f",
+      "parents": [
+        "68533c7c35eae313e05f41b00f4793f0460042e6"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "cfa10d714dc94c3a9e7a367a2a7003ded468363a",
+      "parents": [
+        "01836012751ddbcd70e1b548dc99e3c933317a0f"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "9c8f864474562440a7eba055d3345d7c3f53b99e",
+      "parents": [
+        "cfa10d714dc94c3a9e7a367a2a7003ded468363a"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "0505b6fcf29e1b048b14c0d1ebb246ff7927ec02",
+      "parents": [
+        "9c8f864474562440a7eba055d3345d7c3f53b99e"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "0240827fa6b8c4013fa292ff69a18d72af07159a",
+      "parents": [
+        "0505b6fcf29e1b048b14c0d1ebb246ff7927ec02"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "1ac486ec0ee22444a97b87489cbc08ae5c3496c7",
+      "parents": [
+        "0240827fa6b8c4013fa292ff69a18d72af07159a"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "d8a126f0369a51b19dc284ed95f84c5b1e731a14",
+      "parents": [
+        "1ac486ec0ee22444a97b87489cbc08ae5c3496c7"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "2f4c78f697020f3cb7b16ea49a58b4226d204389",
+      "parents": [
+        "d8a126f0369a51b19dc284ed95f84c5b1e731a14"
+      ],
+      "committed_at": "2026-06-04T18:24:46Z"
+    },
+    {
+      "sha": "92f20f5e0ac1bc1929db5dd2f7c2e641e6b8217d",
+      "parents": [
+        "2f4c78f697020f3cb7b16ea49a58b4226d204389"
+      ],
+      "committed_at": "2026-06-04T21:53:44Z"
+    },
+    {
+      "sha": "6dce01a4fd898b0ff0a65d017bfd63159f3373d6",
+      "parents": [
+        "92f20f5e0ac1bc1929db5dd2f7c2e641e6b8217d"
+      ],
+      "committed_at": "2026-06-04T22:20:47Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

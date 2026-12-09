@@ -1,0 +1,50 @@
+{
+  "sample_id": 17,
+  "repo": "talmolab/sleap-roots",
+  "pr": 260,
+  "sha": "da09e178126118e8ef739f967d96793c58f39ecc",
+  "parents": [
+    "bb2199c26dc2257128539dcb7278b1d7b868f976"
+  ],
+  "committed_at": "2026-07-07T03:44:50Z",
+  "retrieved_at": "2026-12-09T18:06:50.883761+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-07-07-add-trait-extractor-image/design.md",
+      "previous_filename": "openspec/changes/add-trait-extractor-image/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-07-add-trait-extractor-image/proposal.md",
+      "previous_filename": "openspec/changes/add-trait-extractor-image/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-07-add-trait-extractor-image/specs/trait-extractor-image/spec.md",
+      "previous_filename": "openspec/changes/add-trait-extractor-image/specs/trait-extractor-image/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-07-add-trait-extractor-image/tasks.md",
+      "previous_filename": "openspec/changes/add-trait-extractor-image/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/trait-extractor-image/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 199,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

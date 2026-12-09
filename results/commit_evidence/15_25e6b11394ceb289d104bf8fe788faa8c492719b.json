@@ -1,0 +1,365 @@
+{
+  "sample_id": 15,
+  "repo": "TencentBlueKing/bk-lite",
+  "pr": 2697,
+  "sha": "25e6b11394ceb289d104bf8fe788faa8c492719b",
+  "parents": [
+    "b8efd8a7bc9f4250ac76dc6c2db6862e221120e0"
+  ],
+  "committed_at": "2026-04-27T07:22:39Z",
+  "retrieved_at": "2026-12-09T18:06:46.890932+00:00",
+  "files": [
+    {
+      "filename": "agents/sidecar-installer/Makefile",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 1
+    },
+    {
+      "filename": "agents/sidecar-installer/README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 133,
+      "deletions": 8
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 146,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/specs/architecture-rollout-ops/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/specs/controller-architecture-routing/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/specs/node-cpu-architecture/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/controller-arm64-support/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/constants/controller.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/constants/installer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "filename": "server/apps/node_mgmt/constants/node.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/filters/package.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 6
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/commands/backfill_node_cpu_architecture.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/commands/collector_package_init.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/commands/controller_package_init.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/commands/installer_init.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 5
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/commands/verify_architecture_rollout.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/services/node_init/controller_init.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 4
+    },
+    {
+      "filename": "server/apps/node_mgmt/management/utils.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "server/apps/node_mgmt/migrations/0032_architecture_support.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/models/installer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 12
+    },
+    {
+      "filename": "server/apps/node_mgmt/models/package.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/node_mgmt/models/sidecar.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 49
+    },
+    {
+      "filename": "server/apps/node_mgmt/serializers/controller.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/node_mgmt/serializers/node.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 15
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/install_token.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/installer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 9
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/installer_session.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 11
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/package.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 4
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/sidecar.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/services/version_upgrade.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 12
+    },
+    {
+      "filename": "server/apps/node_mgmt/tasks/installer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 51,
+      "deletions": 4
+    },
+    {
+      "filename": "server/apps/node_mgmt/tasks/version_discovery.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 20
+    },
+    {
+      "filename": "server/apps/node_mgmt/tests/test_architecture_support.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 772,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/utils/architecture.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "server/apps/node_mgmt/views/controller.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 5
+    },
+    {
+      "filename": "server/apps/node_mgmt/views/installer.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3
+    },
+    {
+      "filename": "server/apps/node_mgmt/views/package.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 13
+    },
+    {
+      "filename": "server/apps/node_mgmt/views/sidecar.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 5
+    },
+    {
+      "filename": "web/src/app/node-manager/(pages)/cloudregion/node/controllerInstall/installConfig/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/node-manager/(pages)/cloudregion/node/controllerInstall/installing/operationGuidance.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/node-manager/(pages)/cloudregion/node/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/node-manager/(pages)/controller/page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/node-manager/api/useControllerApi.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2
+    },
+    {
+      "filename": "web/src/app/node-manager/api/usePackageApi.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/node-manager/components/sidecar/collectorModal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/node-manager/components/sidecar/detail.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/node-manager/hooks/index.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "web/src/app/node-manager/types/controller.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "web/src/app/node-manager/types/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,50 @@
+{
+  "sample_id": 40,
+  "repo": "liqiongyu/agentpack",
+  "pr": 358,
+  "sha": "4a6e02cc29095efcd439cf39ab1fa11b489b8cc4",
+  "parents": [
+    "becf33dee47d7ab56ed15af58c0acac3cf720958"
+  ],
+  "committed_at": "2026-01-16T10:20:08Z",
+  "retrieved_at": "2026-12-09T18:08:40.965197+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-mcp-toolset-stability/proposal.md",
+      "previous_filename": "openspec/changes/update-mcp-toolset-stability/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-mcp-toolset-stability/specs/agentpack-mcp/spec.md",
+      "previous_filename": "openspec/changes/update-mcp-toolset-stability/specs/agentpack-mcp/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-16-update-mcp-toolset-stability/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/update-mcp-toolset-stability/tasks.md",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 16
+    },
+    {
+      "filename": "openspec/specs/agentpack-mcp/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 81,
+      "deletions": 4
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

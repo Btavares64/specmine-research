@@ -1,0 +1,266 @@
+{
+  "sample_id": 36,
+  "repo": "hugr-lab/mssql-extension",
+  "pr": 32,
+  "retrieved_at": "2026-12-09T17:53:17.402406+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-28T18:54:00Z",
+    "changed_files": 30,
+    "commits": 5,
+    "head_sha": "ff06f23024e4ffdba9637761e3a59d981ffd741d"
+  },
+  "files": [
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 5
+    },
+    {
+      "filename": "docs/architecture.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/connection-management.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 6
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/contracts/pool-stats-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 134,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/contracts/settings-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 236,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 197,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 175,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 192,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 163,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 266,
+      "deletions": 0
+    },
+    {
+      "filename": "src/catalog/mssql_catalog.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 1
+    },
+    {
+      "filename": "src/catalog/mssql_transaction.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 1
+    },
+    {
+      "filename": "src/connection/mssql_diagnostic.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "src/connection/mssql_pool_manager.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "src/connection/mssql_settings.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "src/dml/ctas/mssql_ctas_executor.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 5
+    },
+    {
+      "filename": "src/dml/ctas/mssql_physical_ctas.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/catalog/mssql_catalog.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/connection/mssql_pool_manager.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/connection/mssql_settings.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "src/include/mssql_secret.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/mssql_storage.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/query/mssql_result_stream.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/tds/tds_connection_pool.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/mssql_secret.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 3
+    },
+    {
+      "filename": "src/mssql_storage.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 97,
+      "deletions": 23
+    },
+    {
+      "filename": "src/query/mssql_query_executor.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1
+    },
+    {
+      "filename": "src/query/mssql_result_stream.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 3
+    }
+  ],
+  "commits": [
+    {
+      "sha": "159b732cced4f13c33ebe0652dbd8c58ae99e2ca",
+      "parents": [
+        "1565f4c31117d9f77496555b7ae74c126173d076"
+      ],
+      "committed_at": "2026-01-28T17:38:45Z"
+    },
+    {
+      "sha": "69fd83a7defc27ba74f4ed0a3adc2a96f8f09e43",
+      "parents": [
+        "159b732cced4f13c33ebe0652dbd8c58ae99e2ca"
+      ],
+      "committed_at": "2026-01-28T17:41:25Z"
+    },
+    {
+      "sha": "b7eea077de5eac44dcd6f0f41f171a31404e94b7",
+      "parents": [
+        "69fd83a7defc27ba74f4ed0a3adc2a96f8f09e43"
+      ],
+      "committed_at": "2026-01-28T17:59:39Z"
+    },
+    {
+      "sha": "8c138462ecd91c12268a75c1643d63fc41e784f8",
+      "parents": [
+        "b7eea077de5eac44dcd6f0f41f171a31404e94b7"
+      ],
+      "committed_at": "2026-01-28T18:47:15Z"
+    },
+    {
+      "sha": "ff06f23024e4ffdba9637761e3a59d981ffd741d",
+      "parents": [
+        "8c138462ecd91c12268a75c1643d63fc41e784f8"
+      ],
+      "committed_at": "2026-01-28T18:49:33Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

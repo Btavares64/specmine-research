@@ -1,0 +1,316 @@
+{
+  "sample_id": 44,
+  "repo": "lininn/openflow",
+  "pr": 10,
+  "retrieved_at": "2026-12-09T17:53:41.274893+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-12T10:39:17Z",
+    "changed_files": 39,
+    "commits": 3,
+    "head_sha": "908d37c4cc3d95f00934325aa873d0f2ea007c71"
+  },
+  "files": [
+    {
+      "filename": ".claude/skills/openflow/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/openflow/brainstorming.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/openflow/grill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/openflow/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".claude/skills/openflow/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".codex/skills/openflow/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".codex/skills/openflow/brainstorming.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".codex/skills/openflow/grill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".codex/skills/openflow/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".codex/skills/openflow/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".cursor/skills/openflow-grill/SKILL.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": ".cursor/skills/openflow/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 8
+    },
+    {
+      "filename": ".cursor/skills/openflow/amend.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 9
+    },
+    {
+      "filename": ".cursor/skills/openflow/brainstorming.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".cursor/skills/openflow/build.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1
+    },
+    {
+      "filename": ".cursor/skills/openflow/close.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 5
+    },
+    {
+      "filename": ".cursor/skills/openflow/grill.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "filename": ".cursor/skills/openflow/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".cursor/skills/openflow/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 71,
+      "deletions": 13
+    },
+    {
+      "filename": ".opencode/commands/openflow/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".opencode/commands/openflow/brainstorming.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".opencode/commands/openflow/grill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": ".opencode/commands/openflow/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": ".opencode/commands/openflow/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "README.zh-CN.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openflow-architecture.png",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openflow-architecture.svg",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openflow-workflow.png",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openflow-workflow.svg",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "package-lock.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "package.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "src/core/skill-generator.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "templates/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "templates/brainstorming.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": "templates/grill.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "templates/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2
+    },
+    {
+      "filename": "templates/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "fbe4bac51bbcf6f6d37e43d3a21d11ce0e07373f",
+      "parents": [
+        "63c52db4e4f9602cbece65e34e08191dafdff866"
+      ],
+      "committed_at": "2026-06-11T02:44:59Z"
+    },
+    {
+      "sha": "fff31de0292d4171bc3b57ed79500f6fb5e75eb1",
+      "parents": [
+        "fbe4bac51bbcf6f6d37e43d3a21d11ce0e07373f",
+        "db1596986f82ea1964dd75e091d8b2b4056fea39"
+      ],
+      "committed_at": "2026-06-12T10:22:19Z"
+    },
+    {
+      "sha": "908d37c4cc3d95f00934325aa873d0f2ea007c71",
+      "parents": [
+        "fff31de0292d4171bc3b57ed79500f6fb5e75eb1"
+      ],
+      "committed_at": "2026-06-12T10:35:38Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

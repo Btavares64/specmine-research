@@ -1,0 +1,85 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "81f1a8c020e3a691dc4f3ca65dc890b172a04da8",
+  "parents": [
+    "26b7dcf19c7b6aec67c0352d041237563a3c512c"
+  ],
+  "committed_at": "2026-06-14T21:00:00Z",
+  "retrieved_at": "2026-12-09T18:08:47.191509+00:00",
+  "files": [
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/architecture.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/faq.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/file-index-electron.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "docs/file-index-shared.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 4
+    },
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 7
+    },
+    {
+      "filename": "packages/client/src/components/DiagnosticsSection.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/git-source.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "qa/tests/10-bundled-git.ps1",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 97,
+      "deletions": 0
+    },
+    {
+      "filename": "qa/tests/run-all.ps1",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

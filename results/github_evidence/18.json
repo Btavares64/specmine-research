@@ -1,0 +1,392 @@
+{
+  "sample_id": 18,
+  "repo": "Shen-Ming-Hong/singular-blockly",
+  "pr": 76,
+  "retrieved_at": "2026-12-09T17:52:13.006998+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-22T08:02:28Z",
+    "changed_files": 47,
+    "commits": 6,
+    "head_sha": "9a4817f7e47a110972caefed123bb852d48c171e"
+  },
+  "files": [
+    {
+      "filename": ".github/copilot-instructions.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/feature.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "README.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 1
+    },
+    {
+      "filename": "media/blockly/blocks/txt.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "filename": "media/blockly/generators/txt/txt.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "media/css/blocklyEdit.css",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 285,
+      "deletions": 12
+    },
+    {
+      "filename": "media/html/blocklyEdit.html",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "media/js/blocklyEdit.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1227,
+      "deletions": 21
+    },
+    {
+      "filename": "media/locales/bg/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/cs/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/de/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/en/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/es/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/fr/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/hu/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/it/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/ja/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/ko/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/pl/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/pt-br/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/ru/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/tr/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/locales/zh-hant/messages.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "media/toolbox/categories/txt.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-blocks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 161,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-postmessage.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 217,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/contracts/txt-virtual-controls-runtime-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 256,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 307,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 284,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 220,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 159,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 185,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/053-txt-virtual-controls/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 260,
+      "deletions": 0
+    },
+    {
+      "filename": "src/mcp/block-dictionary.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 10
+    },
+    {
+      "filename": "src/services/txtVirtualControlRuntimeService.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 357,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/fixtures/txt-workspace-main.bak.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/fixtures/txt-workspace-main.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/messageHandler.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 201,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/suite/code-generation.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/suite/txtVirtualControlRuntimeService.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 185,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/suite/txtVirtualControlsIdentity.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 200,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/suite/txtVirtualControlsPersistence.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 208,
+      "deletions": 0
+    },
+    {
+      "filename": "src/test/suite/txtWorkspaceFixtures.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 2
+    },
+    {
+      "filename": "src/types/txtVirtualControls.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 296,
+      "deletions": 0
+    },
+    {
+      "filename": "src/webview/messageHandler.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 244,
+      "deletions": 7
+    },
+    {
+      "filename": "txt-runtime/virtual_controls_runtime.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 285,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "bca7398297ba9777f15b5fedd12988d3fe961aa8",
+      "parents": [
+        "32811d4bc3590efd3b983a2a3ddbf720513f1fd4"
+      ],
+      "committed_at": "2026-05-21T10:07:17Z"
+    },
+    {
+      "sha": "a028dd01d5f749168a784760da9df2ca83b812c1",
+      "parents": [
+        "bca7398297ba9777f15b5fedd12988d3fe961aa8"
+      ],
+      "committed_at": "2026-05-21T12:37:55Z"
+    },
+    {
+      "sha": "2dbe3766df18393bc9d5f21d30fa73c882aebf52",
+      "parents": [
+        "a028dd01d5f749168a784760da9df2ca83b812c1"
+      ],
+      "committed_at": "2026-05-21T13:12:53Z"
+    },
+    {
+      "sha": "4dccea06d5e2000aaf7961a82a4a534ddff821ea",
+      "parents": [
+        "2dbe3766df18393bc9d5f21d30fa73c882aebf52"
+      ],
+      "committed_at": "2026-05-21T13:22:22Z"
+    },
+    {
+      "sha": "d2424b3873381d04c595ff2069cfedfb77cdcdf9",
+      "parents": [
+        "4dccea06d5e2000aaf7961a82a4a534ddff821ea"
+      ],
+      "committed_at": "2026-05-22T07:21:19Z"
+    },
+    {
+      "sha": "9a4817f7e47a110972caefed123bb852d48c171e",
+      "parents": [
+        "d2424b3873381d04c595ff2069cfedfb77cdcdf9"
+      ],
+      "committed_at": "2026-05-22T08:00:47Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

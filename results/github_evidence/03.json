@@ -1,0 +1,63 @@
+{
+  "sample_id": 3,
+  "repo": "liqiongyu/agentpack",
+  "pr": 697,
+  "retrieved_at": "2026-12-09T17:51:17.531759+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-22T14:48:18Z",
+    "changed_files": 5,
+    "commits": 1,
+    "head_sha": "0f554171fca1f92715ebe7dd478169733191b266"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-deploy-tool-module/.openspec.yaml",
+      "previous_filename": "openspec/changes/refactor-mcp-deploy-tool-module/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-deploy-tool-module/README.md",
+      "previous_filename": "openspec/changes/refactor-mcp-deploy-tool-module/README.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-deploy-tool-module/proposal.md",
+      "previous_filename": "openspec/changes/refactor-mcp-deploy-tool-module/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-deploy-tool-module/specs/agentpack-mcp/spec.md",
+      "previous_filename": "openspec/changes/refactor-mcp-deploy-tool-module/specs/agentpack-mcp/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-22-refactor-mcp-deploy-tool-module/tasks.md",
+      "previous_filename": "openspec/changes/refactor-mcp-deploy-tool-module/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "0f554171fca1f92715ebe7dd478169733191b266",
+      "parents": [
+        "3e4463d255b3a845e5439ef5694dbd633e344a85"
+      ],
+      "committed_at": "2026-01-22T14:43:01Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

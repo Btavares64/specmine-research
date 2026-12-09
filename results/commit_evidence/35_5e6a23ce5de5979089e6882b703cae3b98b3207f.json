@@ -1,0 +1,43 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "5e6a23ce5de5979089e6882b703cae3b98b3207f",
+  "parents": [
+    "116911b54c3cec7cc6ee6e0a197a278f3072ba71"
+  ],
+  "committed_at": "2026-04-26T09:29:45Z",
+  "retrieved_at": "2026-12-09T18:08:29.092903+00:00",
+  "files": [
+    {
+      "filename": ".claude/rules/moai/core/settings-management.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 86,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-006/progress.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/output_styles_audit_test.go",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 535,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/rules/moai/core/settings-management.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 86,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

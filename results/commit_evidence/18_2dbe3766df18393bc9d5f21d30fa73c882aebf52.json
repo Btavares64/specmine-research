@@ -1,0 +1,22 @@
+{
+  "sample_id": 18,
+  "repo": "Shen-Ming-Hong/singular-blockly",
+  "pr": 76,
+  "sha": "2dbe3766df18393bc9d5f21d30fa73c882aebf52",
+  "parents": [
+    "a028dd01d5f749168a784760da9df2ca83b812c1"
+  ],
+  "committed_at": "2026-05-21T13:12:53Z",
+  "retrieved_at": "2026-12-09T18:06:53.411751+00:00",
+  "files": [
+    {
+      "filename": "specs/053-txt-virtual-controls/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 260,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

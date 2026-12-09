@@ -1,0 +1,22 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "6a2be93bce19e332b0c8140213e3d59fb2174a46",
+  "parents": [
+    "b9f3818c13bf7ea6386320d701c719e1c023282f"
+  ],
+  "committed_at": "2026-05-06T02:58:41Z",
+  "retrieved_at": "2026-12-09T18:08:01.086256+00:00",
+  "files": [
+    {
+      "filename": ".specify/extensions/gaia/test/smoke-uat-write.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 418,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

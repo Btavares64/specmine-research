@@ -1,0 +1,49 @@
+{
+  "sample_id": 37,
+  "repo": "liqiongyu/agentpack",
+  "pr": 529,
+  "retrieved_at": "2026-12-09T17:53:20.442619+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-20T02:42:31Z",
+    "changed_files": 3,
+    "commits": 1,
+    "head_sha": "a2c63af505dc96c3c3306417d5cab986c96ba33f"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-01-20-refactor-command-handlers-deploy-apply/proposal.md",
+      "previous_filename": "openspec/changes/refactor-command-handlers-deploy-apply/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-20-refactor-command-handlers-deploy-apply/specs/agentpack/spec.md",
+      "previous_filename": "openspec/changes/refactor-command-handlers-deploy-apply/specs/agentpack/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-01-20-refactor-command-handlers-deploy-apply/tasks.md",
+      "previous_filename": "openspec/changes/refactor-command-handlers-deploy-apply/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a2c63af505dc96c3c3306417d5cab986c96ba33f",
+      "parents": [
+        "8ebdb1d7516d2e5807a9c58d143b890cde4b0dfb"
+      ],
+      "committed_at": "2026-01-20T02:36:40Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

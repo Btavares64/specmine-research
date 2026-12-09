@@ -1,0 +1,15 @@
+{
+  "sample_id": 44,
+  "repo": "lininn/openflow",
+  "pr": 10,
+  "sha": "fff31de0292d4171bc3b57ed79500f6fb5e75eb1",
+  "parents": [
+    "fbe4bac51bbcf6f6d37e43d3a21d11ce0e07373f",
+    "db1596986f82ea1964dd75e091d8b2b4056fea39"
+  ],
+  "committed_at": "2026-06-12T10:22:19Z",
+  "retrieved_at": "2026-12-09T18:08:52.126202+00:00",
+  "files": [],
+  "pages": 1,
+  "status": "complete"
+}

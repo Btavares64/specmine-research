@@ -1,0 +1,29 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "cfed5a525a8e9b5f348ade73f854d886f56d86dd",
+  "parents": [
+    "3cb80a6fa5375e34d845dca055ed371f53d118e8"
+  ],
+  "committed_at": "2026-05-06T02:40:49Z",
+  "retrieved_at": "2026-12-09T18:07:51.914674+00:00",
+  "files": [
+    {
+      "filename": ".specify/extensions/gaia/commands/wiki-promote.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/extension.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

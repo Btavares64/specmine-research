@@ -1,0 +1,148 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "f8082d80224934b8a80519eae18caf3f4232dd47",
+  "parents": [
+    "e73a16272393dc1bf86ab577cfe1b6bcac72061b"
+  ],
+  "committed_at": "2026-06-14T20:59:22Z",
+  "retrieved_at": "2026-12-09T18:08:45.471859+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows/_electron-build.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": ".pi/settings.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 21
+    },
+    {
+      "filename": "packages/electron/forge.config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/_git-version.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/assert-runnable-bundle.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/bundle-server.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/download-git-windows.mjs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 170,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/config-api.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/server.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/server/src/terminal-manager.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/shared/src/__tests__/ensure-bundled-git.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 111,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/__tests__/select-git-source.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/config.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/binary-lookup.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/shared/src/platform/ensure-bundled-git.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 173,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/git-source.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 92,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/select-git-source.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

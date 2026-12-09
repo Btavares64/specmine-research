@@ -1,0 +1,91 @@
+{
+  "sample_id": 29,
+  "repo": "Chorus-AIDLC/Chorus",
+  "pr": 401,
+  "retrieved_at": "2026-12-09T17:52:50.478610+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-07-06T07:56:59Z",
+    "changed_files": 8,
+    "commits": 2,
+    "head_sha": "ac032a140d5cda882ea2384ae9d520f569c41f54"
+  },
+  "files": [
+    {
+      "filename": "cli/__tests__/daemon-lifecycle.test.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 1
+    },
+    {
+      "filename": "cli/daemon-lifecycle.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 4
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-05-fix-daemon-stop-ntp-false-stale/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-05-fix-daemon-stop-ntp-false-stale/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-05-fix-daemon-stop-ntp-false-stale/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 96,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-05-fix-daemon-stop-ntp-false-stale/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-05-fix-daemon-stop-ntp-false-stale/specs/daemon-background-lifecycle/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/daemon-background-lifecycle/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "8ab466f13ac3de7dc7b86bf4f1aee3b029a39b61",
+      "parents": [
+        "f67cd28021035b66159e724e290e1d84b75613cf"
+      ],
+      "committed_at": "2026-07-05T16:04:33Z"
+    },
+    {
+      "sha": "ac032a140d5cda882ea2384ae9d520f569c41f54",
+      "parents": [
+        "8ab466f13ac3de7dc7b86bf4f1aee3b029a39b61"
+      ],
+      "committed_at": "2026-07-05T16:09:23Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

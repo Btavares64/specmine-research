@@ -1,0 +1,22 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "7413ee8416bbe12e9ac0df52f31d3ce16091fe00",
+  "parents": [
+    "5e6a23ce5de5979089e6882b703cae3b98b3207f"
+  ],
+  "committed_at": "2026-04-26T09:29:45Z",
+  "retrieved_at": "2026-12-09T18:08:30.012579+00:00",
+  "files": [
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-006/progress.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 56,
+      "deletions": 26
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

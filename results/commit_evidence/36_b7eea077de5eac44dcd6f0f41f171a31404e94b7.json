@@ -1,0 +1,29 @@
+{
+  "sample_id": 36,
+  "repo": "hugr-lab/mssql-extension",
+  "pr": 32,
+  "sha": "b7eea077de5eac44dcd6f0f41f171a31404e94b7",
+  "parents": [
+    "69fd83a7defc27ba74f4ed0a3adc2a96f8f09e43"
+  ],
+  "committed_at": "2026-01-28T17:59:39Z",
+  "retrieved_at": "2026-12-09T18:08:35.130565+00:00",
+  "files": [
+    {
+      "filename": "src/dml/ctas/mssql_ctas_executor.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/dml/ctas/mssql_physical_ctas.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

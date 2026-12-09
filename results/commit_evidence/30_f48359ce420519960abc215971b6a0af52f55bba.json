@@ -1,0 +1,43 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "sha": "f48359ce420519960abc215971b6a0af52f55bba",
+  "parents": [
+    "e0add104ea0e51f50aadc6bea994a2d13c707c7c"
+  ],
+  "committed_at": "2026-04-23T05:27:35Z",
+  "retrieved_at": "2026-12-09T18:07:31.332567+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/check_actor_trust.inline.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 16
+    },
+    {
+      "filename": ".github/workflows-src/code-factory-issue/scripts/check_duplicate_pr.inline.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": ".github/workflows-src/lib/code-factory-issue.js",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows-src/lib/code-factory-issue.test.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

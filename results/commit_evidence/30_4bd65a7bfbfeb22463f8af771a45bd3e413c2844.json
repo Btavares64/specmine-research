@@ -1,0 +1,22 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "sha": "4bd65a7bfbfeb22463f8af771a45bd3e413c2844",
+  "parents": [
+    "9c57ea09cb7009c5836ac435a4d805d8ff1fae7c"
+  ],
+  "committed_at": "2026-04-23T04:26:29Z",
+  "retrieved_at": "2026-12-09T18:07:28.874449+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/code-factory-issue-workflow/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

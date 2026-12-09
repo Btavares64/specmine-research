@@ -1,0 +1,105 @@
+{
+  "sample_id": 48,
+  "repo": "Chorus-AIDLC/Chorus",
+  "pr": 362,
+  "retrieved_at": "2026-12-09T17:53:55.255651+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-26T04:36:16Z",
+    "changed_files": 11,
+    "commits": 1,
+    "head_sha": "453bb2a1c2d33d58de3bed9e7e9ba5d48687f7ff"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 166,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/specs/assign-modal-mobile-layout/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-06-26-fix-assign-modals-mobile-overflow/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/assign-modal-mobile-layout/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 79,
+      "deletions": 0
+    },
+    {
+      "filename": "src/app/(dashboard)/projects/[uuid]/ideas/assign-idea-modal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 51,
+      "deletions": 55
+    },
+    {
+      "filename": "src/app/(dashboard)/projects/[uuid]/tasks/assign-task-modal.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 51,
+      "deletions": 55
+    },
+    {
+      "filename": "src/components/ui/__tests__/scrollable-dialog.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 130,
+      "deletions": 0
+    },
+    {
+      "filename": "src/components/ui/scrollable-dialog.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "453bb2a1c2d33d58de3bed9e7e9ba5d48687f7ff",
+      "parents": [
+        "91a25bf3a99508fb6fbac1e51fec46162acfa04c"
+      ],
+      "committed_at": "2026-06-26T01:52:33Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

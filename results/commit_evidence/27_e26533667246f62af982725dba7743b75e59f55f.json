@@ -1,0 +1,22 @@
+{
+  "sample_id": 27,
+  "repo": "tencentcloudstack/terraform-provider-tencentcloud",
+  "pr": 4174,
+  "sha": "e26533667246f62af982725dba7743b75e59f55f",
+  "parents": [
+    "7ff633d35efc5e64b692ceb4f3bcf8a405071871"
+  ],
+  "committed_at": "2026-06-02T08:26:52Z",
+  "retrieved_at": "2026-12-09T18:07:20.477621+00:00",
+  "files": [
+    {
+      "filename": "tencentcloud/services/bh/resource_tc_bh_bind_device_account_kubeconfig.go",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

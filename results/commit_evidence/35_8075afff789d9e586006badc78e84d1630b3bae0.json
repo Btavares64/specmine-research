@@ -1,0 +1,43 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "8075afff789d9e586006badc78e84d1630b3bae0",
+  "parents": [
+    "81f67227dfd0f9a62e3484b996f543069d4c3b90"
+  ],
+  "committed_at": "2026-04-26T09:29:38Z",
+  "retrieved_at": "2026-12-09T18:08:19.873867+00:00",
+  "files": [
+    {
+      "filename": ".moai/specs/SPEC-V3R2-CON-001/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 53,
+      "deletions": 27
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-EXT-001/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 5
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-001/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 57,
+      "deletions": 27
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R2-WF-006/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 9
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

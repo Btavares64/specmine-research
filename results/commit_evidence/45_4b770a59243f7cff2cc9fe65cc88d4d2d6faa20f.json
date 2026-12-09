@@ -1,0 +1,29 @@
+{
+  "sample_id": 45,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 3364,
+  "sha": "4b770a59243f7cff2cc9fe65cc88d4d2d6faa20f",
+  "parents": [
+    "9302970bed861ec8299de75acc26020399d7349b"
+  ],
+  "committed_at": "2026-05-27T04:19:08Z",
+  "retrieved_at": "2026-12-09T18:08:54.788504+00:00",
+  "files": [
+    {
+      "filename": "docs/resources/kibana_slo.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "examples/resources/elasticstack_kibana_slo/resource.tf",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

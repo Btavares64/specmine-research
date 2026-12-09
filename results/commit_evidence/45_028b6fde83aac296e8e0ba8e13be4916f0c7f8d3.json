@@ -1,0 +1,57 @@
+{
+  "sample_id": 45,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 3364,
+  "sha": "028b6fde83aac296e8e0ba8e13be4916f0c7f8d3",
+  "parents": [
+    "1e42735d5a451cbcf08b64376330c1f8c3dc88a3"
+  ],
+  "committed_at": "2026-05-27T06:53:45Z",
+  "retrieved_at": "2026-12-09T18:08:56.634887+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-05-27-slo-kql-regexp-query-docs/.openspec.yaml",
+      "previous_filename": "openspec/changes/slo-kql-regexp-query-docs/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-27-slo-kql-regexp-query-docs/design.md",
+      "previous_filename": "openspec/changes/slo-kql-regexp-query-docs/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-27-slo-kql-regexp-query-docs/proposal.md",
+      "previous_filename": "openspec/changes/slo-kql-regexp-query-docs/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-27-slo-kql-regexp-query-docs/specs/kibana-slo/spec.md",
+      "previous_filename": "openspec/changes/slo-kql-regexp-query-docs/specs/kibana-slo/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-27-slo-kql-regexp-query-docs/tasks.md",
+      "previous_filename": "openspec/changes/slo-kql-regexp-query-docs/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/kibana-slo/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 24,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

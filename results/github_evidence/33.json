@@ -1,0 +1,91 @@
+{
+  "sample_id": 33,
+  "repo": "Kulitorum/Decenza",
+  "pr": 1425,
+  "retrieved_at": "2026-12-09T17:53:05.082748+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-07-06T17:23:22Z",
+    "changed_files": 8,
+    "commits": 2,
+    "head_sha": "affbddc0d15f5f23f3ab702d8147d90edac84a35"
+  },
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/specs/live-milk-readout/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-07-06-restore-live-milk-weigh/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/live-milk-readout/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "qml/components/layout/items/SteamItem.qml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "qml/pages/IdlePage.qml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 30,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "22442496c96f64d243fa564f69912c5846b1ffa6",
+      "parents": [
+        "17d71b6f2511b970cf7976b95ef88d146a68265e"
+      ],
+      "committed_at": "2026-07-06T17:16:38Z"
+    },
+    {
+      "sha": "affbddc0d15f5f23f3ab702d8147d90edac84a35",
+      "parents": [
+        "22442496c96f64d243fa564f69912c5846b1ffa6"
+      ],
+      "committed_at": "2026-07-06T17:18:10Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

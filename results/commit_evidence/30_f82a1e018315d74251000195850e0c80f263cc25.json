@@ -1,0 +1,57 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "sha": "f82a1e018315d74251000195850e0c80f263cc25",
+  "parents": [
+    "1f60aa5ae0ddae6eea4ad003e66f232945fe72a1"
+  ],
+  "committed_at": "2026-04-23T06:04:46Z",
+  "retrieved_at": "2026-12-09T18:07:33.075786+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/.openspec.yaml",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/design.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/proposal.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/specs/ci-code-factory-issue-intake/spec.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/specs/ci-code-factory-issue-intake/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-04-23-code-factory-issue-workflow/tasks.md",
+      "previous_filename": "openspec/changes/code-factory-issue-workflow/tasks.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/ci-code-factory-issue-intake/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

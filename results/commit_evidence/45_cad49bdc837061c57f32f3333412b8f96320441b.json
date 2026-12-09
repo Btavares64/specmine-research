@@ -1,0 +1,14 @@
+{
+  "sample_id": 45,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 3364,
+  "sha": "cad49bdc837061c57f32f3333412b8f96320441b",
+  "parents": [
+    "028b6fde83aac296e8e0ba8e13be4916f0c7f8d3"
+  ],
+  "committed_at": "2026-05-27T06:53:48Z",
+  "retrieved_at": "2026-12-09T18:08:57.554938+00:00",
+  "files": [],
+  "pages": 1,
+  "status": "complete"
+}

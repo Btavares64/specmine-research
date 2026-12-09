@@ -1,0 +1,71 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "26b7dcf19c7b6aec67c0352d041237563a3c512c",
+  "parents": [
+    "f8082d80224934b8a80519eae18caf3f4232dd47"
+  ],
+  "committed_at": "2026-06-14T20:59:22Z",
+  "retrieved_at": "2026-12-09T18:08:46.464959+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "filename": "packages/client/src/components/SettingsPanel.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/electron/scripts/download-git-windows.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/electron/src/lib/app-menu.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 7
+    },
+    {
+      "filename": "packages/server/src/routes/system-routes.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/__tests__/no-hardcoded-bundled-git-paths.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/doctor-core.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/shared/src/platform/git-source.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 53,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

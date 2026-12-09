@@ -1,0 +1,63 @@
+{
+  "sample_id": 8,
+  "repo": "HamedMP/matrix-os",
+  "pr": 641,
+  "retrieved_at": "2026-12-09T17:51:35.578543+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-27T21:52:34Z",
+    "changed_files": 2,
+    "commits": 4,
+    "head_sha": "5fa8f95ff4e23de124e5c80fe1fe430f4878f792"
+  },
+  "files": [
+    {
+      "filename": "specs/098-terminal-session-reliability/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-terminal-session-reliability/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 255,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "594a3a38ed78b31726d6bd4d6a22e368c0031ebf",
+      "parents": [
+        "7e3e9603394538a7202af7124545e7b4830dcf34"
+      ],
+      "committed_at": "2026-06-25T08:45:11Z"
+    },
+    {
+      "sha": "d71dbb7f3ab10735d5aa336e5dbd95eb172f5560",
+      "parents": [
+        "594a3a38ed78b31726d6bd4d6a22e368c0031ebf"
+      ],
+      "committed_at": "2026-06-25T09:55:30Z"
+    },
+    {
+      "sha": "31ccad39c877684a461369aa7d12d9105c966360",
+      "parents": [
+        "d71dbb7f3ab10735d5aa336e5dbd95eb172f5560"
+      ],
+      "committed_at": "2026-06-26T12:39:35Z"
+    },
+    {
+      "sha": "5fa8f95ff4e23de124e5c80fe1fe430f4878f792",
+      "parents": [
+        "31ccad39c877684a461369aa7d12d9105c966360"
+      ],
+      "committed_at": "2026-06-27T21:48:33Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

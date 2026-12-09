@@ -1,0 +1,22 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "00f07494a751a98c6243f81261e01f54c5d6b739",
+  "parents": [
+    "c1dc75f1cd5d5cf3d81f6e4b215adfe4e6830c81"
+  ],
+  "committed_at": "2026-04-26T09:29:33Z",
+  "retrieved_at": "2026-12-09T18:08:17.799347+00:00",
+  "files": [
+    {
+      "filename": ".moai/specs/SPEC-WF-AUDIT-GATE-001/progress.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

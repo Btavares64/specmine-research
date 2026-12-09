@@ -1,0 +1,177 @@
+{
+  "sample_id": 1,
+  "repo": "gmeligio/flutter-docker-image",
+  "pr": 443,
+  "retrieved_at": "2026-12-09T17:51:11.020274+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-11T20:29:15Z",
+    "changed_files": 14,
+    "commits": 8,
+    "head_sha": "567eeec0dd612881867cec7dd737598e050dfb8d"
+  },
+  "files": [
+    {
+      "filename": ".claude/skills/openspec-init/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/gx.toml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/release.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/.openspec.yaml",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/.verify-passed",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/design.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/proposal.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/specs/windows-image-testing/spec.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/specs/windows-image-testing/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/tasks.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/tasks.md",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/design.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 7
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/specs/windows-image-release/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 6
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 17
+    },
+    {
+      "filename": "openspec/specs/windows-image-testing/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 150,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "8a2bca9de07955dc54ee5a32b12fb2fd80a4b0eb",
+      "parents": [
+        "792b91c4451caf2d0034fc35441afd1bb20ee90d"
+      ],
+      "committed_at": "2026-05-10T14:32:44Z"
+    },
+    {
+      "sha": "7b65fc72480c13e63ba4b0baff224f7a24040ba0",
+      "parents": [
+        "8a2bca9de07955dc54ee5a32b12fb2fd80a4b0eb"
+      ],
+      "committed_at": "2026-05-10T15:06:20Z"
+    },
+    {
+      "sha": "a30e3bf51c7f75af948b8aa3ae1997fd589eb80a",
+      "parents": [
+        "7b65fc72480c13e63ba4b0baff224f7a24040ba0",
+        "d03dc18e78d5123504b391275add3fd7c47451cb"
+      ],
+      "committed_at": "2026-05-10T15:11:40Z"
+    },
+    {
+      "sha": "dc308373bc69461e8ff200cd10d0c415a328359b",
+      "parents": [
+        "a30e3bf51c7f75af948b8aa3ae1997fd589eb80a"
+      ],
+      "committed_at": "2026-05-10T15:14:53Z"
+    },
+    {
+      "sha": "e4cea63e4dd7b8cec0d630af8f72af4b3d0d4a97",
+      "parents": [
+        "dc308373bc69461e8ff200cd10d0c415a328359b"
+      ],
+      "committed_at": "2026-05-10T15:22:28Z"
+    },
+    {
+      "sha": "34907a5580ad5236b0ff19b6a832db3f4d2723b0",
+      "parents": [
+        "e4cea63e4dd7b8cec0d630af8f72af4b3d0d4a97"
+      ],
+      "committed_at": "2026-05-10T15:24:10Z"
+    },
+    {
+      "sha": "70548c5db3182bdad3b08975424c9df674d8c9f8",
+      "parents": [
+        "34907a5580ad5236b0ff19b6a832db3f4d2723b0",
+        "b8b0869a57689bbe28f210042defb4efd6c75212"
+      ],
+      "committed_at": "2026-05-11T17:16:40Z"
+    },
+    {
+      "sha": "567eeec0dd612881867cec7dd737598e050dfb8d",
+      "parents": [
+        "70548c5db3182bdad3b08975424c9df674d8c9f8"
+      ],
+      "committed_at": "2026-05-11T17:17:00Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

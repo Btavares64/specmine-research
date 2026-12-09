@@ -1,0 +1,43 @@
+{
+  "sample_id": 42,
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "pr": 124,
+  "sha": "e913147d23e4cd4cb951c1435940a580198dc07c",
+  "parents": [
+    "00d8c4d19f5b985ffa6c72c768533ef3af67b059"
+  ],
+  "committed_at": "2026-06-14T20:59:22Z",
+  "retrieved_at": "2026-12-09T18:08:42.605099+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows/spike-git-bash.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/proposal.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 58,
+      "deletions": 20
+    },
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/specs/windows-git-bash-runtime/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 9
+    },
+    {
+      "filename": "openspec/changes/embed-git-bash-on-windows/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 10
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

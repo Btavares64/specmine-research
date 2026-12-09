@@ -1,0 +1,65 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "sha": "37292b28510e554409098bf2132684db72926238",
+  "parents": [
+    "9eea5af0b54d82810dba4f2b64d30dd43f24a9c4",
+    "7f0aa62b7934a882a53f3e65428c2ea7a53ba0a6"
+  ],
+  "committed_at": "2026-06-09T17:35:05Z",
+  "retrieved_at": "2026-12-09T18:06:46.035973+00:00",
+  "files": [
+    {
+      "filename": "LESSONS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "scripts/release-notes-claude.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "scripts/release-notes-evidence.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 93,
+      "deletions": 13
+    },
+    {
+      "filename": "scripts/release-notes-plugin.mjs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/scripts/release-notes-claude.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 77,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/scripts/release-notes-evidence.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 101,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/scripts/release-notes-plugin.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,169 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "287aa457980e17a2c9dac7d29000166929e807a0",
+  "parents": [
+    "25195c2df018b8c14fcc8d7f5e5732aaccaa7c03"
+  ],
+  "committed_at": "2026-04-26T09:29:42Z",
+  "retrieved_at": "2026-12-09T18:08:21.921972+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/moai-design-system/SKILL.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 146,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-domain-database/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 8
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-core/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 62,
+      "deletions": 5
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 70,
+      "deletions": 9
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/modules/assumption-matrix.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/modules/cognitive-bias.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 199,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/modules/first-principles.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 140,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/modules/trade-off-analysis.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 154,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/references/philosopher-examples.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 228,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-foundation-thinking/references/philosopher-reference.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 157,
+      "deletions": 0
+    },
+    {
+      "filename": ".claude/skills/moai-workflow-project/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 92,
+      "deletions": 11
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-design-system/SKILL.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 146,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-domain-database/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 8
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-core/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 62,
+      "deletions": 5
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 70,
+      "deletions": 9
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/modules/assumption-matrix.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/modules/cognitive-bias.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 199,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/modules/first-principles.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 140,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/modules/trade-off-analysis.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 154,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/references/philosopher-examples.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 228,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-foundation-thinking/references/philosopher-reference.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 157,
+      "deletions": 0
+    },
+    {
+      "filename": "internal/template/templates/.claude/skills/moai-workflow-project/SKILL.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 92,
+      "deletions": 11
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

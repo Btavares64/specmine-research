@@ -1,0 +1,29 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "sha": "60f4a983e90f08920a271875dd68efbc8e19a015",
+  "parents": [
+    "d77c4c06d31078df314dc88158865dd3c77e5526"
+  ],
+  "committed_at": "2026-04-23T23:19:40Z",
+  "retrieved_at": "2026-12-09T18:07:35.529969+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows/code-factory-issue.lock.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 18
+    },
+    {
+      "filename": ".github/workflows/code-factory-issue.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 30,
+      "deletions": 2
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

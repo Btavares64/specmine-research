@@ -1,0 +1,57 @@
+{
+  "sample_id": 9,
+  "repo": "gaia-react/gaia",
+  "pr": 484,
+  "sha": "1193445c14189d4f1d0cb303ffaa8a13e07a0256",
+  "parents": [
+    "026dd45047c654dd06d53998abd516ca7dae2033"
+  ],
+  "committed_at": "2026-07-01T13:21:35Z",
+  "retrieved_at": "2026-12-09T18:06:12.588232+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/gaia/references/plan.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 44,
+      "deletions": 136
+    },
+    {
+      "filename": ".gaia/manifest.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1
+    },
+    {
+      "filename": ".gaia/specs.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 1
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 150
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/spec-renumber.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 0,
+      "deletions": 7
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

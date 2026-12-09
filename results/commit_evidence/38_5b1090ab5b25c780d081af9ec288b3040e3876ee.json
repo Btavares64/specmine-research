@@ -1,0 +1,267 @@
+{
+  "sample_id": 38,
+  "repo": "elsa-workflows/elsa-studio",
+  "pr": 900,
+  "sha": "5b1090ab5b25c780d081af9ec288b3040e3876ee",
+  "parents": [
+    "e28009240d56da5ec5c7e1fe0807c96efae3c86a"
+  ],
+  "committed_at": "2026-06-08T10:15:46Z",
+  "retrieved_at": "2026-12-09T18:08:39.121289+00:00",
+  "files": [
+    {
+      "filename": ".specify/feature.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "AGENTS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "Elsa.Studio.sln",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/contracts/weaver-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 153,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/009-weaver-copilot-ui/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "filename": "src/bundles/Elsa.Studio/Elsa.Studio.csproj",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/hosts/Elsa.Studio.Host.Server/Program.cs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/hosts/Elsa.Studio.Host.Wasm/Program.cs",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI.Tests/Elsa.Studio.AI.Tests.csproj",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI.Tests/WeaverMenuTests.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI.Tests/WeaverSerializationTests.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI.Tests/WeaverWorkspaceReducerTests.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 125,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Client/IWeaverApi.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Contracts/IWeaverService.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Elsa.Studio.AI.csproj",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Extensions/ServiceCollectionExtensions.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Feature.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Menu/WeaverMenu.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Models/WeaverContracts.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Models/WeaverJsonContext.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Models/WeaverWorkspaceModels.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/README.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Services/RemoteWeaverService.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Services/WeaverStreamClient.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/Services/WeaverWorkspaceReducer.cs",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 161,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/UI/Components/CapabilityPill.razor",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/UI/Components/CapabilityPill.razor.css",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/UI/Pages/Weaver.razor",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 352,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/UI/Pages/Weaver.razor.css",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 196,
+      "deletions": 0
+    },
+    {
+      "filename": "src/modules/Elsa.Studio.AI/_Imports.razor",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

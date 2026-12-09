@@ -1,0 +1,36 @@
+{
+  "sample_id": 1,
+  "repo": "gmeligio/flutter-docker-image",
+  "pr": 443,
+  "sha": "e4cea63e4dd7b8cec0d630af8f72af4b3d0d4a97",
+  "parents": [
+    "dc308373bc69461e8ff200cd10d0c415a328359b"
+  ],
+  "committed_at": "2026-05-10T15:22:28Z",
+  "retrieved_at": "2026-12-09T18:05:47.497748+00:00",
+  "files": [
+    {
+      "filename": ".github/gx.toml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": ".github/workflows/release.yml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/p2-release-windows-image/tasks.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,169 @@
+{
+  "sample_id": 24,
+  "repo": "Soju06/codex-lb",
+  "pr": 854,
+  "sha": "1e63823fac8d4553832d2dd6d4b9bf5656fb90fc",
+  "parents": [
+    "581322e42e3b9efbb8c4c2f22dba8cf31f1a57e4"
+  ],
+  "committed_at": "2026-06-04T18:24:45Z",
+  "retrieved_at": "2026-12-09T18:07:04.606081+00:00",
+  "files": [
+    {
+      "filename": ".gitignore",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "app/dependencies.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "app/main.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/__init__.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/api.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/repository.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 183,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/schemas.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 48,
+      "deletions": 0
+    },
+    {
+      "filename": "app/modules/reports/service.py",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 91,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/superpowers/plans/2026-05-29-reports-page.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1294,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/superpowers/specs/2026-05-29-reports-design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 115,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/App.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/components/layout/app-header.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/api.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/cost-per-day-chart.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/daily-detail-table.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/model-distribution-donut.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-filters.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-summary-cards.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/tokens-per-day-chart.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/hooks/use-reports.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/schemas.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

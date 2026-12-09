@@ -1,0 +1,15 @@
+{
+  "sample_id": 10,
+  "repo": "carverauto/serviceradar",
+  "pr": 2519,
+  "retrieved_at": "2026-12-09T17:51:43.061256+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-01-26T05:42:29Z",
+    "changed_files": 0,
+    "commits": 0,
+    "head_sha": "3094f1a2a0453e0a3122830a4780a08db4bab04a"
+  },
+  "status": "error",
+  "error": "Command '['gh', 'api', 'repos/carverauto/serviceradar/pulls/2519/files?per_page=100', '--paginate']' returned non-zero exit status 1.\ngh: Sorry, there was a problem generating this diff. The repository may be missing relevant data. (HTTP 422)\n"
+}

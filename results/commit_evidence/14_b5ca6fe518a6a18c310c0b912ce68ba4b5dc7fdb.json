@@ -1,0 +1,3551 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "sha": "b5ca6fe518a6a18c310c0b912ce68ba4b5dc7fdb",
+  "parents": [
+    "3541ea3bb56841b4e6bd84deb375d8dec3bab2a8",
+    "565e892d3dce9e7e21d9b6bbb23fb820d2428f55"
+  ],
+  "committed_at": "2026-06-09T11:31:28Z",
+  "retrieved_at": "2026-12-09T18:06:35.112875+00:00",
+  "files": [
+    {
+      "filename": ".storybook/mocks/app/actions/aspm-ingest.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": ".storybook/mocks/app/actions/aspm-scan.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 102,
+      "deletions": 0
+    },
+    {
+      "filename": "CHANGELOG.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "LESSONS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 111,
+      "deletions": 6
+    },
+    {
+      "filename": "apis/json-schema/AiChangeRiskSignal.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/AiSignalState.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/AiSignalType.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ApiAsset.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Application.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/AssetType.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/BusinessUnit.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/CVEReference.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/CampaignStatus.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/CanonicalSeverity.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/CloudEnvironment.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ComplianceControl.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ComplianceFramework.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Criticality.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/DataClassification.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ExceptionReason.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Exposure.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/FeatureFlags.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 3
+    },
+    {
+      "filename": "apis/json-schema/FindingDomain.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/FindingFilter.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/FindingState.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Owner.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/OwnershipPath.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/RemediationCampaign.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/RiskException.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/RiskExceptionStatus.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/RiskScore.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/RiskScoreBreakdown.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/SLAWindow.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanRun.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanStage.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanStageName.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanStageStatus.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanStatus.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScanTrigger.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ScannerProfile.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/SecurityFinding.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/SecurityPolicy.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Service.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 25,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/SlaState.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/Team.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/api/domain-models.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 211,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/architecture/aspm-scanning.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "filename": "docs/architecture/aspm.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 219,
+      "deletions": 0
+    },
+    {
+      "filename": "package.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/ai-change-risk-signal-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 73,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/api-asset-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/application-repository.interface.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/business-unit-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/cloud-environment-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/compliance-control-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/finding-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 202,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/owner-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/remediation-campaign-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/risk-exception-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 73,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/risk-score-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/scan-run-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/security-policy-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/service-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/team-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/agent-security-analyzer-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/exploit-intel-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/file-tree-reader-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/finding-ingest-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/git-ownership-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/osv-vulnerability-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/ownership-yaml-reader.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/sbom-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/sla-clock-port.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ai-review/dismiss-ai-signal.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 97,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ai-review/graduate-ai-signal-to-finding.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 116,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ai-review/list-ai-signals.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ai-review/record-ai-change-risk-signal.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 81,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/campaigns/close-campaign.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 79,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/campaigns/create-campaign.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 74,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/campaigns/get-campaign-progress.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/campaigns/list-campaigns.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/campaigns/update-campaign.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/compliance/get-compliance-coverage.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 101,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/exceptions/declare-exception.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 91,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/exceptions/list-expiring-exceptions.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/exceptions/revoke-exception.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/bulk-convert-findings.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/compute-risk-score-for-finding.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/convert-finding-to-work-item.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 141,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/enrich-with-exploit-intel.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/get-finding.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/ingest-findings.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 294,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/ingest-sbom.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 227,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/list-findings.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/rank-findings.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/findings/recompute-all-risk-scores.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 91,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ownership/assign-owner.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 76,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ownership/import-ownership-yaml.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ownership/list-owner-rollups.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ownership/list-owners.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/ownership/resolve-ownership-for-finding.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/posture/get-application-posture.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 87,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/posture/get-posture-summary.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 107,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/posture/get-risk-trend.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 57,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/posture/list-inventory-posture.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 83,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/scan/get-scan-run.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/scan/list-scan-runs.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/scan/list-scan-targets.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 135,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/scan/rescan-application.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/aspm/scan/scan-application.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 442,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/campaigns/count-progress.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/dedup/finding-dedup-key.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/ai-signal-already-graduated.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/ai-signal-not-found.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/application-not-found.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/campaign-closed.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/exception-already-active.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/exception-expired.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/finding-not-found.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/ingestion-too-large.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/owner-not-found.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/errors/owner-orphaned-finding.error.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/exceptions/audit-entry.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/exceptions/effective-finding-state.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/ownership/path-glob.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/ownership/resolve-ownership.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 106,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/posture/build-trend-buckets.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/redactor/redact-secrets.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/redactor/secret-patterns.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/entropy.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/container-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/dotnet-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/go-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/iac-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 120,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/jvm-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/npm-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/parser-types.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/php-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/python-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/ruby-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/manifest-parsers/rust-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/sbom-builder.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 81,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/scan-input.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/secret-rule-pack.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 124,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scan/secret-scanner.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 97,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scoring/compute-risk-score.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 179,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scoring/severity-mapping.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/scoring/weights.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 120,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/aspm/sla/compute-sla-state.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 74,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/factories/settings-defaults.factory.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/domain/generated/output.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 814,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/container.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/aspm-tokens.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/register-aspm.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 490,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/mappers/application.mapper.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 45,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/mappers/scan-run-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/mappers/settings.mapper.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/101-alter-applications-add-aspm-fields.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/102-create-owners.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/103-create-teams.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/104-create-business-units.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/105-create-services.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/106-create-api-assets.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/107-create-cloud-environments.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 56,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/108-create-security-findings.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 109,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/109-add-finding-exploit-intel-fields.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/110-create-risk-scores.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/111-create-security-policies.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 114,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/112-create-risk-exceptions.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/113-create-remediation-campaigns.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/114-create-ai-change-risk-signals.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 88,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/115-create-compliance-controls.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 127,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/116-add-feature-flag-aspm.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/117-default-on-projects-code-review-collaboration-aspm.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/118-create-scan-runs.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/119-add-scanner-profile-to-applications.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/120-create-project-memory.ts",
+      "previous_filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/109-create-project-memory.ts",
+      "status": "renamed",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/data/compliance-control-seed.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 385,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/finding-filter-sql.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 59,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/ai-signal-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 102,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/api-asset-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/business-unit-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/campaign-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/cloud-environment-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/compliance-control-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/exception-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/finding-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 139,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/owner-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/risk-score-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/security-policy-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/service-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/mappers/team-mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-ai-change-risk-signal-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 179,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-api-asset-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-business-unit-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-cloud-environment-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 101,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-compliance-control-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 138,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-finding-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 370,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-owner-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-remediation-campaign-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 185,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-risk-exception-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-risk-score-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-scan-run-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 63,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-security-policy-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 176,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-service-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 87,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/aspm/sqlite-team-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/sqlite-application.repository.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/agents/agent-security-analyzer.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 166,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/agents/container-hardening-agent.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/agents/iac-security-agent.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/agents/sast-analysis-agent.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/cyclonedx-sbom-adapter.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/cyclonedx-schema.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/cyclonedx-walker.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 238,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/epss-feed-loader.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/exploit-intel-adapter.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 123,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/file-tree-reader.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 143,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/git-ownership-adapter.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 137,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/kev-feed-loader.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 111,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/noop-ai-change-risk-signal-repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/osv-vulnerability-adapter.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 256,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/ownership-yaml-reader.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 77,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/sarif-ingest-adapter.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 73,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/sarif-schema.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/sarif-walker.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 252,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/scan-scheduler.service.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/aspm/system-sla-clock.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "recaps/2026-05.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 12,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-ai-review.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-compliance.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-dashboard.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-findings.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-inventory.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/app-aspm-owners.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/cli-output.txt",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/integration-tests-output.txt",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 169,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/evidence/unit-tests-output.txt",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 500,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/feature.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/plan.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 750,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/research.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 867,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/spec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 251,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-aspm-platform/tasks.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2018,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-ai-review-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 202,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-campaigns-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 262,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-exceptions-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-findings-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 226,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-ingest-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 173,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-posture-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 143,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/aspm-scan-command.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 150,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/commands/aspm/resolve-application.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/cli/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/actions/aspm-ingest.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 171,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/actions/aspm-scan.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 290,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/api/aspm/findings/[id]/risk-score/route.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/api/aspm/posture/stream/route.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 156,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/ai-review/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 46,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/compliance/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/findings/[id]/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/findings/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/inventory/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/layout.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/owners/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/aspm/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/common/merge-review/merge-review.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 40,
+      "deletions": 7
+    },
+    {
+      "filename": "src/presentation/web/components/common/repository-node/repository-drawer.stories.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/common/sidebar-nav-group/sidebar-nav-group.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 88,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/common/sidebar-nav-group/sidebar-nav-group.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 146,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/ai-review-queue.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/ai-review-queue.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 267,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-application-section.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-application-section.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 136,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-ingest-dialog/aspm-ingest-dialog.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-ingest-dialog/aspm-ingest-dialog.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 342,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-inventory-columns.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 213,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-inventory-tree.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 76,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-inventory-tree.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 113,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-repo-actions.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 108,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-row-actions-manager.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/aspm-row-actions.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/build-aspm-inventory-rows.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 184,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-inventory-tree/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-scan-dialog/aspm-scan-dialog.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 137,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-scan-dialog/aspm-scan-dialog.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 550,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-scan-dialog/compute-bulk-targets.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 176,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-sub-nav/aspm-sub-nav.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/aspm-sub-nav/aspm-sub-nav.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/asset-risk-graph/asset-node.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 57,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/asset-risk-graph/asset-node.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/asset-risk-graph/asset-risk-graph.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/asset-risk-graph/asset-risk-graph.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 174,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/asset-risk-graph/build-asset-graph-nodes.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 108,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/campaign-board.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/campaign-board.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 278,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/compliance-coverage-view.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 131,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/compliance-coverage-view.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 247,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/finding-actions.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/finding-actions.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 173,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/finding-detail-panel.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 181,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/finding-detail-panel.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 194,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-filter-bar.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-filter-bar.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 169,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-page-client.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-page-client.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-table.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 132,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/findings-table.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 212,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/owner-map.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/owner-map.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 182,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/posture-cards-live.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 43,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/posture-cards-live.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 63,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/posture-cards.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/posture-cards.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 227,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/risk-score-breakdown.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/risk-score-breakdown.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 222,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/risk-trend-chart.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/risk-trend-chart.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 174,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/scan-progress-panel/scan-progress-panel.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 100,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/scan-progress-panel/scan-progress-panel.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/scanner-profile-section/scanner-profile-section.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 44,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/scanner-profile-section/scanner-profile-section.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 168,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/severity-badge.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/severity-badge.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 54,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/sla-badge.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/aspm/sla-badge.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/feature-tree-table/feature-tree-table.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 45,
+      "deletions": 3
+    },
+    {
+      "filename": "src/presentation/web/components/features/settings/settings-page-client.stories.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/settings/settings-page-client.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/layouts/app-sidebar/app-sidebar.stories.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/layouts/app-sidebar/app-sidebar.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 84,
+      "deletions": 27
+    },
+    {
+      "filename": "src/presentation/web/hooks/feature-flags-context.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/lib/feature-flags.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 3
+    },
+    {
+      "filename": "tests/e2e/web/aspm-dashboard-happy-path.spec.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 157,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/epss/epss-sample.csv",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 124,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/kev/cisa-kev-sample.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 610,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/ownership/ownership-sample.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/sarif/semgrep-sample.sarif.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/sarif/trivy-sample.sarif.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/sbom/cyclonedx-1.5-sample.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/fixtures/aspm/scoring/golden-cases.json",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 252,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/helpers/aspm/fake-sla-clock.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/di/container-bootstrap.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/di/register-aspm.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 100,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/ai-change-risk-signal-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 215,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/api-asset-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 106,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/business-unit-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 73,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/cloud-environment-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/compliance-control-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 228,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/finding-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 234,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/owner-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 115,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/posture-aggregates.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 225,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/rank-findings-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 178,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/remediation-campaign-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 170,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/risk-exception-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 182,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/risk-score-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 134,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/scan-run-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/security-policy-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/service-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 97,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/aspm/team-repository.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 92,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-101-aspm-applications.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 145,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-102-104-aspm-ownership.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 174,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-108-aspm-findings.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 171,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-110-aspm-risk-scores.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-111-aspm-security-policies.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-112-aspm-risk-exceptions.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 83,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/persistence/sqlite/migration-113-aspm-remediation-campaigns.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 82,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/repositories/sqlite-settings.repository.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/cyclonedx-sbom-adapter.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 101,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/exploit-intel-adapter.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/ingest-findings.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 183,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/ingest-sbom.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 115,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/ownership-yaml-reader.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/aspm/sarif-ingest-adapter.int.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/application/use-cases/aspm/scan/list-scan-targets.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 180,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/application/use-cases/aspm/scan/scan-application.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 344,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/application-aspm-fields.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 103,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/build-trend-buckets.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 62,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/compute-risk-score.golden.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 84,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/compute-risk-score.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 238,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/compute-sla-state.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 178,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/effective-finding-state.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/entities.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 263,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/errors.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 86,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/finding-dedup-key.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/redact-secrets.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 102,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/register-aspm.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 119,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/resolve-ownership.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 181,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/scan/sbom-builder.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 312,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/scan/secret-scanner.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 179,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/aspm/typespec-output.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 207,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/domain/factories/settings-defaults.factory.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 4
+    },
+    {
+      "filename": "tests/unit/infrastructure/persistence/sqlite/mappers/application.mapper.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 49,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/persistence/sqlite/mappers/settings.mapper.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/aspm/agents/agent-security-analyzer.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 122,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/aspm/git-ownership-adapter.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 71,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/aspm/osv-vulnerability-adapter.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/aspm/scan-scheduler.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/aspm/system-sla-clock.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/settings-service-update.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/components/common/add-repository-button/add-repository-button.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/ai-review-queue.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/aspm-application-section.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 94,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/aspm-inventory-tree/aspm-inventory-columns.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 104,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/aspm-inventory-tree/aspm-inventory-tree.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/aspm-inventory-tree/build-aspm-inventory-rows.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 273,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/aspm-scan-dialog/compute-bulk-targets.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/asset-risk-graph.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 50,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/build-asset-graph-nodes.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/campaign-board.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 116,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/compliance-coverage-view.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 134,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/finding-actions.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/finding-detail-panel.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 143,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/findings-filter-bar.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/findings-table.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 129,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/owner-map.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 103,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/posture-cards.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/risk-score-breakdown.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 128,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/risk-trend-chart.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/severity-badge.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/features/aspm/sla-badge.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/layouts/app-shell-variant.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/layouts/app-shell.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/layouts/app-sidebar.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/lib/feature-flags.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 37,
+      "deletions": 2
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/assign-owner.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 114,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/bulk-convert-findings.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 131,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/compute-risk-score-for-finding.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 161,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/convert-finding-to-work-item.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 194,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/create-campaign.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 105,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/declare-exception.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 190,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/dismiss-ai-signal.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 138,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-application-posture.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 117,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-campaign-progress.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 266,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-compliance-coverage.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 137,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-finding.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-posture-summary.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 238,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/get-risk-trend.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 80,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/graduate-ai-signal-to-finding.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 169,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/import-ownership-yaml.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/ingest-findings.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 419,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/ingest-sbom.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 298,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-ai-signals.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 115,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-expiring-exceptions.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 107,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-findings.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-inventory-posture.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 134,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-owner-rollups.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 121,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/list-owners.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/rank-findings.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 101,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/recompute-all-risk-scores.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 131,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/record-ai-change-risk-signal.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 142,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/resolve-ownership-for-finding.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 112,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/aspm/revoke-exception.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 124,
+      "deletions": 0
+    },
+    {
+      "filename": "translations/ar/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/de/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/en/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/es/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/fr/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/he/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/pt/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/ru/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "translations/uk/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 2
+    },
+    {
+      "filename": "tsp/domain/entities/application.tsp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/ai-change-risk-signal.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 55,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/api-asset.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/business-unit.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/cloud-environment.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/compliance-control.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/index.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/owner.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 30,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/remediation-campaign.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/risk-exception.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/risk-score.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 36,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/scan-run.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/security-finding.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 109,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/security-policy.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/service.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/aspm/team.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/index.tsp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/settings.tsp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 3
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/ai-signal-state.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 25,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/ai-signal-type.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/asset-type.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/campaign-status.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/canonical-severity.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/compliance-framework.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/criticality.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/cve-reference.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 25,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/data-classification.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/exception-reason.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/exposure.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/finding-domain.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/finding-filter.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/finding-state.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/index.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 31,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/ownership-path.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/risk-score-breakdown.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scan-stage-name.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scan-stage-status.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scan-stage.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scan-status.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scan-trigger.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/scanner-profile.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 21,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/sla-state.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/aspm/sla-window.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/value-objects/index.tsp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    }
+  ],
+  "pages": 6,
+  "status": "complete"
+}

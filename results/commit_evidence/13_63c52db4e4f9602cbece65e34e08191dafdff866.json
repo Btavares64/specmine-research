@@ -1,0 +1,29 @@
+{
+  "sample_id": 13,
+  "repo": "lininn/openflow",
+  "pr": 9,
+  "sha": "63c52db4e4f9602cbece65e34e08191dafdff866",
+  "parents": [
+    "ac82604f75c1298ddaf2ed5a84494ca362b6c11d"
+  ],
+  "committed_at": "2026-06-11T02:36:14Z",
+  "retrieved_at": "2026-12-09T18:06:29.258285+00:00",
+  "files": [
+    {
+      "filename": "package-lock.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "package.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

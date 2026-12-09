@@ -1,0 +1,449 @@
+{
+  "sample_id": 35,
+  "repo": "modu-ai/moai-adk",
+  "pr": 713,
+  "sha": "b38c664bc40f3e51dae1d3e36f85d41b63630e34",
+  "parents": [
+    "f20f883f61a808e59066682dc2f0980502f98537"
+  ],
+  "committed_at": "2026-04-26T09:29:42Z",
+  "retrieved_at": "2026-12-09T18:08:24.783852+00:00",
+  "files": [
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/SKILL.md",
+      "previous_filename": ".claude/skills/moai-design-craft/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/modules/critique-workflow.md",
+      "previous_filename": ".claude/skills/moai-design-craft/modules/critique-workflow.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/modules/design-memory.md",
+      "previous_filename": ".claude/skills/moai-design-craft/modules/design-memory.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/modules/intent-first.md",
+      "previous_filename": ".claude/skills/moai-design-craft/modules/intent-first.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-craft/modules/web-copy-craft.md",
+      "previous_filename": ".claude/skills/moai-design-craft/modules/web-copy-craft.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/SKILL.md",
+      "previous_filename": ".claude/skills/moai-design-tools/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/reference/comparison.md",
+      "previous_filename": ".claude/skills/moai-design-tools/reference/comparison.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/reference/figma.md",
+      "previous_filename": ".claude/skills/moai-design-tools/reference/figma.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/reference/pencil-code.md",
+      "previous_filename": ".claude/skills/moai-design-tools/reference/pencil-code.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-design-tools/reference/pencil-renderer.md",
+      "previous_filename": ".claude/skills/moai-design-tools/reference/pencil-renderer.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/SKILL.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/modules/INDEX.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/modules/INDEX.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/modules/api-documentation.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/modules/api-documentation.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/modules/code-documentation.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/modules/code-documentation.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/modules/multi-format-output.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/modules/multi-format-output.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/modules/user-guides.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/modules/user-guides.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/references/examples.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-docs-generation/references/reference.md",
+      "previous_filename": ".claude/skills/moai-docs-generation/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/SKILL.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/accessibility-wcag.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/accessibility-wcag.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/component-architecture.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/component-architecture.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/design-system-tokens.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/design-system-tokens.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/icon-libraries.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/icon-libraries.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/theming-system.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/theming-system.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/modules/web-interface-guidelines.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/modules/web-interface-guidelines.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/references/examples.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-domain-uiux/references/reference.md",
+      "previous_filename": ".claude/skills/moai-domain-uiux/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-context/SKILL.md",
+      "previous_filename": ".claude/skills/moai-foundation-context/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-context/references/examples.md",
+      "previous_filename": ".claude/skills/moai-foundation-context/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-context/references/reference.md",
+      "previous_filename": ".claude/skills/moai-foundation-context/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/SKILL.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/modules/assumption-matrix.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/modules/assumption-matrix.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/modules/cognitive-bias.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/modules/cognitive-bias.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/modules/first-principles.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/modules/first-principles.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/modules/trade-off-analysis.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/modules/trade-off-analysis.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/references/examples.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-foundation-philosopher/references/reference.md",
+      "previous_filename": ".claude/skills/moai-foundation-philosopher/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/SKILL.md",
+      "previous_filename": ".claude/skills/moai-platform-database-cloud/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/reference/comparison.md",
+      "previous_filename": ".claude/skills/moai-platform-database-cloud/reference/comparison.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/reference/firestore.md",
+      "previous_filename": ".claude/skills/moai-platform-database-cloud/reference/firestore.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/reference/neon.md",
+      "previous_filename": ".claude/skills/moai-platform-database-cloud/reference/neon.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-platform-database-cloud/reference/supabase.md",
+      "previous_filename": ".claude/skills/moai-platform-database-cloud/reference/supabase.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/SKILL.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/modules/INDEX.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/modules/INDEX.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/modules/svg-animation.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/modules/svg-animation.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/modules/svg-basics.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/modules/svg-basics.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/modules/svg-optimization.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/modules/svg-optimization.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/modules/svg-styling.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/modules/svg-styling.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/references/examples.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-tool-svg/references/reference.md",
+      "previous_filename": ".claude/skills/moai-tool-svg/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/SKILL.md",
+      "previous_filename": ".claude/skills/moai-workflow-jit-docs/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/modules/advanced-patterns.md",
+      "previous_filename": ".claude/skills/moai-workflow-jit-docs/modules/advanced-patterns.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/modules/optimization.md",
+      "previous_filename": ".claude/skills/moai-workflow-jit-docs/modules/optimization.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/references/examples.md",
+      "previous_filename": ".claude/skills/moai-workflow-jit-docs/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-jit-docs/references/reference.md",
+      "previous_filename": ".claude/skills/moai-workflow-jit-docs/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/SKILL.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/modules/code-templates.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/modules/code-templates.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/modules/feedback-templates.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/modules/feedback-templates.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/modules/template-optimizer.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/modules/template-optimizer.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/references/examples.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/references/examples.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-templates/references/reference.md",
+      "previous_filename": ".claude/skills/moai-workflow-templates/references/reference.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/archive/skills/v3.0/moai-workflow-thinking/SKILL.md",
+      "previous_filename": ".claude/skills/moai-workflow-thinking/SKILL.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

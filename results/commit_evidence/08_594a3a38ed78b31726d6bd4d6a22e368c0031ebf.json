@@ -1,0 +1,36 @@
+{
+  "sample_id": 8,
+  "repo": "HamedMP/matrix-os",
+  "pr": 641,
+  "sha": "594a3a38ed78b31726d6bd4d6a22e368c0031ebf",
+  "parents": [
+    "7e3e9603394538a7202af7124545e7b4830dcf34"
+  ],
+  "committed_at": "2026-06-25T08:45:11Z",
+  "retrieved_at": "2026-12-09T18:06:09.210071+00:00",
+  "files": [
+    {
+      "filename": ".specify/feature.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "specs/098-terminal-session-reliability/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 35,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/098-terminal-session-reliability/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 234,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,29 @@
+{
+  "sample_id": 24,
+  "repo": "Soju06/codex-lb",
+  "pr": 854,
+  "sha": "cfa10d714dc94c3a9e7a367a2a7003ded468363a",
+  "parents": [
+    "01836012751ddbcd70e1b548dc99e3c933317a0f"
+  ],
+  "committed_at": "2026-06-04T18:24:46Z",
+  "retrieved_at": "2026-12-09T18:07:09.521756+00:00",
+  "files": [
+    {
+      "filename": "app/modules/reports/repository.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "tests/integration/test_reports_api.py",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 46,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

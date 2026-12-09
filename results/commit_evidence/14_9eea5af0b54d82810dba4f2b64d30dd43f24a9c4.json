@@ -1,0 +1,92 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "sha": "9eea5af0b54d82810dba4f2b64d30dd43f24a9c4",
+  "parents": [
+    "f4894cbf278d6de505dba9e753d15735af4ca2b0"
+  ],
+  "committed_at": "2026-06-09T15:03:15Z",
+  "retrieved_at": "2026-12-09T18:06:45.116805+00:00",
+  "files": [
+    {
+      "filename": "LESSONS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/embedding-provider.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/register-services.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/embeddings/openai-compatible-embedding-provider.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/embedding-memory-relevance-scorer.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/lexical-memory-relevance-scorer.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 56
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/relevance-ranking.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/feature.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "specs/102-shep-brain/tasks.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/embeddings/openai-compatible-embedding-provider.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/project-memory/embedding-memory-relevance-scorer.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

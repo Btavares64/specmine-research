@@ -1,0 +1,43 @@
+{
+  "sample_id": 24,
+  "repo": "Soju06/codex-lb",
+  "pr": 854,
+  "sha": "01836012751ddbcd70e1b548dc99e3c933317a0f",
+  "parents": [
+    "68533c7c35eae313e05f41b00f4793f0460042e6"
+  ],
+  "committed_at": "2026-06-04T18:24:46Z",
+  "retrieved_at": "2026-12-09T18:07:08.703718+00:00",
+  "files": [
+    {
+      "filename": "frontend/src/features/reports/components/reports-filters.test.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 2
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-filters.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-page.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 63,
+      "deletions": 0
+    },
+    {
+      "filename": "frontend/src/features/reports/components/reports-page.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 5
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

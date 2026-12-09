@@ -1,0 +1,92 @@
+{
+  "sample_id": 31,
+  "repo": "gaia-react/gaia",
+  "pr": 86,
+  "sha": "22fbcc0225d7cd634bba3d72e8e44435ea4634f0",
+  "parents": [
+    "05204a2508e9271187d2ff296ad1c128b41d5905"
+  ],
+  "committed_at": "2026-05-05T16:06:13Z",
+  "retrieved_at": "2026-12-09T18:07:42.263231+00:00",
+  "files": [
+    {
+      "filename": ".claude/skills/gaia/references/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 56,
+      "deletions": 51
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/constitution-check.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 51,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/lint.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 58,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/self-review.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 86,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/commands/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 2
+    },
+    {
+      "filename": ".specify/extensions/gaia/extension.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/gh-mirror.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 45,
+      "deletions": 90
+    },
+    {
+      "filename": ".specify/extensions/gaia/lib/version-check.sh",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 97,
+      "deletions": 92
+    },
+    {
+      "filename": ".specify/presets/gaia/commands/speckit.specify.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/presets/gaia/preset.yml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 32,
+      "deletions": 0
+    },
+    {
+      "filename": ".specify/presets/gaia/templates/spec-template.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 93,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

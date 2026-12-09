@@ -1,0 +1,22 @@
+{
+  "sample_id": 30,
+  "repo": "elastic/terraform-provider-elasticstack",
+  "pr": 2430,
+  "sha": "d77c4c06d31078df314dc88158865dd3c77e5526",
+  "parents": [
+    "1e5d785a3301894dfd7f74d67c7057892e03fb04"
+  ],
+  "committed_at": "2026-04-23T23:19:40Z",
+  "retrieved_at": "2026-12-09T18:07:34.713067+00:00",
+  "files": [
+    {
+      "filename": ".github/workflows-src/code-factory-issue/workflow.md.tmpl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 30,
+      "deletions": 2
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,64 @@
+{
+  "sample_id": 19,
+  "repo": "modu-ai/moai-adk",
+  "pr": 1019,
+  "sha": "47a3215c6f22734e40a98913bd1da3ec3065b20b",
+  "parents": [
+    "fedb67db4b2c59fb1f0829b335b28f082776d344"
+  ],
+  "committed_at": "2026-05-19T20:26:59Z",
+  "retrieved_at": "2026-12-09T18:06:56.824720+00:00",
+  "files": [
+    {
+      "filename": ".moai/harness/usage-log.jsonl",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/acceptance.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 187,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 354,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 263,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/progress.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 39,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 483,
+      "deletions": 0
+    },
+    {
+      "filename": ".moai/specs/SPEC-V3R5-CORE-SLIM-001/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 221,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

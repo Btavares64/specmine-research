@@ -1,0 +1,406 @@
+{
+  "sample_id": 23,
+  "repo": "solana-foundation/explorer",
+  "pr": 1061,
+  "retrieved_at": "2026-12-09T17:52:30.623051+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-05T11:12:04Z",
+    "changed_files": 50,
+    "commits": 5,
+    "head_sha": "d63572219c80103771862aedd67494160dd25ba3"
+  },
+  "files": [
+    {
+      "filename": "app/components/inspector/InstructionsSection.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 111,
+      "deletions": 96
+    },
+    {
+      "filename": "app/components/inspector/__tests__/AssociatedTokenDetailsCard.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 5
+    },
+    {
+      "filename": "app/components/inspector/__tests__/InspectorPage-SystemProgram.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 9
+    },
+    {
+      "filename": "app/components/inspector/__tests__/InspectorPage.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/inspector/__tests__/into-parsed-data.spec.ts",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 108
+    },
+    {
+      "filename": "app/components/inspector/instruction-parsers/spl-token.parser.ts",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 88
+    },
+    {
+      "filename": "app/components/inspector/instruction-parsers/system-program.parser.ts",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 118
+    },
+    {
+      "filename": "app/components/inspector/instruction-parsers/token-2022-program.parser.ts",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 372
+    },
+    {
+      "filename": "app/components/inspector/into-parsed-data.ts",
+      "previous_filename": null,
+      "status": "removed",
+      "additions": 0,
+      "deletions": 488
+    },
+    {
+      "filename": "app/components/instruction/__tests__/AssociatedTokenDetailsCard.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 8
+    },
+    {
+      "filename": "app/components/instruction/__tests__/SystemDetailsCard.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 20
+    },
+    {
+      "filename": "app/components/instruction/__tests__/TokenDetailsCard.spec.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 21,
+      "deletions": 8
+    },
+    {
+      "filename": "app/components/instruction/lighthouse/LighthouseDetailsCard.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "filename": "app/components/instruction/program-metadata-idl/ProgramMetadataIdlInstructionDetailsCard.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3
+    },
+    {
+      "filename": "app/components/instruction/sas/SolanaAttestationDetailsCard.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 14
+    },
+    {
+      "filename": "app/components/instruction/token/types.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "app/components/transaction/InstructionsSection.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2
+    },
+    {
+      "filename": "app/entities/instruction-parser/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "app/entities/instruction-parser/model/compat.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "app/entities/instruction-parser/model/dispatcher.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "app/entities/instruction-parser/model/provider.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 25,
+      "deletions": 0
+    },
+    {
+      "filename": "app/entities/instruction-parser/model/types.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-associated-token/__tests__/associated-token-parser.spec.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 154,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-associated-token/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 6,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-associated-token/lib/associated-token-client.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-associated-token/lib/associated-token-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 89,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-system/__tests__/system-parser.spec.ts",
+      "previous_filename": "app/components/inspector/instruction-parsers/__tests__/system-program.parser.spec.ts",
+      "status": "renamed",
+      "additions": 38,
+      "deletions": 37
+    },
+    {
+      "filename": "app/features/decode-instruction-system/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-system/lib/system-client.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-system/lib/system-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 325,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token-2022/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token-2022/lib/token-2022-client.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 16,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token-2022/lib/token-2022-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 263,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token/index.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token/lib/token-client.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/decode-instruction-token/lib/token-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 119,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/mpl-token-metadata/__tests__/metaplex-token-metadata-parser.spec.ts",
+      "previous_filename": "app/features/mpl-token-metadata/__tests__/metaplex-token-metadata.parser.spec.ts",
+      "status": "renamed",
+      "additions": 19,
+      "deletions": 15
+    },
+    {
+      "filename": "app/features/mpl-token-metadata/index.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 2
+    },
+    {
+      "filename": "app/features/mpl-token-metadata/lib/metaplex-token-metadata-client.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "app/features/mpl-token-metadata/lib/metaplex-token-metadata-parser.ts",
+      "previous_filename": "app/features/mpl-token-metadata/lib/metaplex-token-metadata.parser.ts",
+      "status": "renamed",
+      "additions": 11,
+      "deletions": 9
+    },
+    {
+      "filename": "app/features/mpl-token-metadata/ui/MetaplexTokenMetadataDetailsCard.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 2
+    },
+    {
+      "filename": "app/shared/lib/web3js-compat.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "app/tx/__tests__/instruction-parser-contract.spec.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 368,
+      "deletions": 0
+    },
+    {
+      "filename": "app/tx/instruction-parser-dispatcher.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "filename": "app/tx/instruction-parser-provider.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 11,
+      "deletions": 0
+    },
+    {
+      "filename": "app/tx/layout.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "filename": "app/utils/programs.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 15,
+      "deletions": 0
+    },
+    {
+      "filename": "bench/BUILD.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "openspec/changes/unify-instruction-parsing/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/unify-instruction-parsing/specs/instruction-parser/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 217,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "8ae1e63dd15feb54a99f1f797144df8dbe4523fa",
+      "parents": [
+        "ea505d051b9c897be0c5ed0d1b5d154561c3365d"
+      ],
+      "committed_at": "2026-06-05T07:36:06Z"
+    },
+    {
+      "sha": "b334857d496c4ecf5d395d953ace7c9982b9f90e",
+      "parents": [
+        "8ae1e63dd15feb54a99f1f797144df8dbe4523fa"
+      ],
+      "committed_at": "2026-06-05T07:36:06Z"
+    },
+    {
+      "sha": "399c500d315a761317dd9a277f391e91aa3aaf2b",
+      "parents": [
+        "b334857d496c4ecf5d395d953ace7c9982b9f90e"
+      ],
+      "committed_at": "2026-06-05T07:37:13Z"
+    },
+    {
+      "sha": "0f0796091072c575dadf73f36d358ddfcd534fa9",
+      "parents": [
+        "399c500d315a761317dd9a277f391e91aa3aaf2b"
+      ],
+      "committed_at": "2026-06-05T07:37:13Z"
+    },
+    {
+      "sha": "d63572219c80103771862aedd67494160dd25ba3",
+      "parents": [
+        "0f0796091072c575dadf73f36d358ddfcd534fa9"
+      ],
+      "committed_at": "2026-06-05T07:42:28Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

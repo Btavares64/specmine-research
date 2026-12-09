@@ -1,0 +1,64 @@
+{
+  "sample_id": 1,
+  "repo": "gmeligio/flutter-docker-image",
+  "pr": 443,
+  "sha": "8a2bca9de07955dc54ee5a32b12fb2fd80a4b0eb",
+  "parents": [
+    "792b91c4451caf2d0034fc35441afd1bb20ee90d"
+  ],
+  "committed_at": "2026-05-10T14:32:44Z",
+  "retrieved_at": "2026-12-09T18:05:43.853436+00:00",
+  "files": [
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/.openspec.yaml",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/.openspec.yaml",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/.verify-passed",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/design.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/design.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/proposal.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/proposal.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/specs/windows-image-testing/spec.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/specs/windows-image-testing/spec.md",
+      "status": "renamed",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-10-p1-fix-windows-ci-tests/tasks.md",
+      "previous_filename": "openspec/changes/p1-fix-windows-ci-tests/tasks.md",
+      "status": "renamed",
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "filename": "openspec/specs/windows-image-testing/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 131,
+      "deletions": 0
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

@@ -1,0 +1,112 @@
+{
+  "sample_id": 20,
+  "repo": "halo-dev/halo",
+  "pr": 9988,
+  "retrieved_at": "2026-12-09T17:52:20.182036+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-13T06:57:30Z",
+    "changed_files": 12,
+    "commits": 1,
+    "head_sha": "72502c1abb1872f3919e3b448eb271fcb9b44449"
+  },
+  "files": [
+    {
+      "filename": "application/src/main/resources/extensions/system-configurable-configmap.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 1
+    },
+    {
+      "filename": "application/src/main/resources/initial-data.yaml",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 102,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-setup-agreement-pages/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-setup-agreement-pages/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 53,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-setup-agreement-pages/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-setup-agreement-pages/specs/setup-agreement-pages/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-setup-agreement-pages/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-signup-agreement-pages/.openspec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-signup-agreement-pages/design.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 60,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-signup-agreement-pages/proposal.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 33,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-signup-agreement-pages/specs/signup-agreement/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 65,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/changes/archive/2026-05-12-signup-agreement-pages/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 28,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "72502c1abb1872f3919e3b448eb271fcb9b44449",
+      "parents": [
+        "05e05e5bdaf6c979c31894829f5e40980ba8354d"
+      ],
+      "committed_at": "2026-05-12T09:10:33Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

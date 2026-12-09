@@ -1,0 +1,863 @@
+{
+  "sample_id": 14,
+  "repo": "shep-ai/shep",
+  "pr": 731,
+  "retrieved_at": "2026-12-09T17:51:59.238443+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-06-09T19:30:08Z",
+    "changed_files": 108,
+    "commits": 12,
+    "head_sha": "37292b28510e554409098bf2132684db72926238"
+  },
+  "files": [
+    {
+      "filename": ".storybook/mocks/app/actions/manage-project-memory.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "LESSONS.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 141,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/MemoryCategory.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 10,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/MemoryScope.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "apis/json-schema/ProjectMemory.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 30,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/repositories/project-memory-repository.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 126,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/embedding-provider.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/ports/output/services/memory-relevance-scorer.interface.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 40,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/load-candidate-memory.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 27,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/manage-project-memory.use-case.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/project-memory.constants.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 141,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/read-project-memory.use-case.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 47,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/record-project-memory.use-case.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/render-memory-blob.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/application/use-cases/project-memory/select-project-memory.use-case.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/domain/generated/output.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/container.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/register-repositories.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/register-services.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/di/modules/register-use-cases.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 26,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/mappers/project-memory.mapper.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/120-create-project-memory.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/persistence/sqlite/migrations/121-add-scope-to-project-memory.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 29,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/repositories/sqlite-project-memory.repository.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 114,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/fast-feature-agent-graph.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 28,
+      "deletions": 6
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/feature-agent-graph.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 37,
+      "deletions": 10
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/feature-agent-worker.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 17,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/analyze.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/extract-memory-output-parser.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/extract-memory.node.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 90,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/fast-implement.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/implement.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/merge/ci-watch-fix-loop.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 29,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/merge/merge.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/node-helpers.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 55,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/plan.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/analyze.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/extract-memory.prompt.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 69,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/fast-implement.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/implement.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/merge-prompts.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/plan.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/project-memory-section.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 49,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/requirements.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/prompts/research.prompt.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/requirements.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/nodes/research.node.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/agents/feature-agent/state.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/embeddings/openai-compatible-embedding-provider.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 85,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/interactive/feature-context.builder.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 19,
+      "deletions": 1
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/interactive/lifecycle/boot-prompt.resolver.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 25,
+      "deletions": 2
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/embedding-memory-relevance-scorer.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/lexical-memory-relevance-scorer.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 52,
+      "deletions": 0
+    },
+    {
+      "filename": "packages/core/src/infrastructure/services/project-memory/relevance-ranking.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 78,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/contracts/.gitkeep",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-cross-project.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-empty.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-single-category.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/evidence/project-memory-with-entries.png",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/feature.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 42,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 107,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/plan.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 190,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/research.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 133,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 61,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/spec.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 20,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/102-shep-brain/tasks.yaml",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 410,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/actions/manage-project-memory.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 72,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/app/memory/page.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 24,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/project-memory/project-memory-panel.stories.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 70,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/features/project-memory/project-memory-panel.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 279,
+      "deletions": 0
+    },
+    {
+      "filename": "src/presentation/web/components/layouts/app-sidebar/app-sidebar.tsx",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/di/container-bootstrap.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/integration/infrastructure/repositories/sqlite-project-memory.repository.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 327,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/git/merge-step-real-git/setup.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/integration/infrastructure/services/git/worktree-git-init.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/extract-memory-output-parser.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 64,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/extract-memory.node.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 115,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/merge.node.ci-watch.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/merge.node.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/prompts/implement.prompt.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/prompts/project-memory-section.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 130,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/nodes/repair.node.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/feature-agent/state.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/agents/langgraph/nodes/fast-implement.node.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/embeddings/openai-compatible-embedding-provider.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 66,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/interactive/interactive-session.service.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 1
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/interactive/lifecycle/boot-prompt.resolver.test.ts",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 6
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/project-memory/embedding-memory-relevance-scorer.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 99,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/infrastructure/services/project-memory/lexical-memory-relevance-scorer.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 67,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/presentation/web/components/features/project-memory/project-memory-panel.test.tsx",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 130,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/project-memory/manage-project-memory.use-case.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 110,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/project-memory/read-project-memory.use-case.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 124,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/project-memory/record-project-memory.use-case.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 96,
+      "deletions": 0
+    },
+    {
+      "filename": "tests/unit/use-cases/project-memory/select-project-memory.use-case.test.ts",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 95,
+      "deletions": 0
+    },
+    {
+      "filename": "translations/ar/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/de/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/en/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 1
+    },
+    {
+      "filename": "translations/es/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/fr/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/he/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/pt/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/ru/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "translations/uk/web.json",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 36,
+      "deletions": 3
+    },
+    {
+      "filename": "tsp/domain/entities/index.tsp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "tsp/domain/entities/project-memory.tsp",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 164,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "bdc7939a5c1f00c25535023ddabf42017eaa7271",
+      "parents": [
+        "5f679bd8c117a7db6d47f62eeba64af70fc27ea5"
+      ],
+      "committed_at": "2026-06-09T08:17:26Z"
+    },
+    {
+      "sha": "e2f6df869ec7eb369bbbc0e79f8e8557fef6d77f",
+      "parents": [
+        "bdc7939a5c1f00c25535023ddabf42017eaa7271"
+      ],
+      "committed_at": "2026-06-09T08:54:36Z"
+    },
+    {
+      "sha": "35ad65d81f76206d479f22e55ba891c327ddba7d",
+      "parents": [
+        "e2f6df869ec7eb369bbbc0e79f8e8557fef6d77f"
+      ],
+      "committed_at": "2026-06-09T08:56:54Z"
+    },
+    {
+      "sha": "8df30069c706c970603637e7f1844f977df9c709",
+      "parents": [
+        "35ad65d81f76206d479f22e55ba891c327ddba7d"
+      ],
+      "committed_at": "2026-06-09T10:18:08Z"
+    },
+    {
+      "sha": "3541ea3bb56841b4e6bd84deb375d8dec3bab2a8",
+      "parents": [
+        "8df30069c706c970603637e7f1844f977df9c709"
+      ],
+      "committed_at": "2026-06-09T10:53:16Z"
+    },
+    {
+      "sha": "b5ca6fe518a6a18c310c0b912ce68ba4b5dc7fdb",
+      "parents": [
+        "3541ea3bb56841b4e6bd84deb375d8dec3bab2a8",
+        "565e892d3dce9e7e21d9b6bbb23fb820d2428f55"
+      ],
+      "committed_at": "2026-06-09T11:31:28Z"
+    },
+    {
+      "sha": "9b75b11090ad1e9f6c7e14fc3aceca4337ddd133",
+      "parents": [
+        "b5ca6fe518a6a18c310c0b912ce68ba4b5dc7fdb"
+      ],
+      "committed_at": "2026-06-09T11:52:38Z"
+    },
+    {
+      "sha": "d244a3bc55b089668c7354d024af38d182b22992",
+      "parents": [
+        "9b75b11090ad1e9f6c7e14fc3aceca4337ddd133"
+      ],
+      "committed_at": "2026-06-09T11:54:22Z"
+    },
+    {
+      "sha": "a7494b58c43e2141daa30ea40cb83e42354dd708",
+      "parents": [
+        "d244a3bc55b089668c7354d024af38d182b22992"
+      ],
+      "committed_at": "2026-06-09T13:04:19Z"
+    },
+    {
+      "sha": "f4894cbf278d6de505dba9e753d15735af4ca2b0",
+      "parents": [
+        "a7494b58c43e2141daa30ea40cb83e42354dd708"
+      ],
+      "committed_at": "2026-06-09T14:34:22Z"
+    },
+    {
+      "sha": "9eea5af0b54d82810dba4f2b64d30dd43f24a9c4",
+      "parents": [
+        "f4894cbf278d6de505dba9e753d15735af4ca2b0"
+      ],
+      "committed_at": "2026-06-09T15:03:15Z"
+    },
+    {
+      "sha": "37292b28510e554409098bf2132684db72926238",
+      "parents": [
+        "9eea5af0b54d82810dba4f2b64d30dd43f24a9c4",
+        "7f0aa62b7934a882a53f3e65428c2ea7a53ba0a6"
+      ],
+      "committed_at": "2026-06-09T17:35:05Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}

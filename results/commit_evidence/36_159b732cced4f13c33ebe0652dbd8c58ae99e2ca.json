@@ -1,0 +1,190 @@
+{
+  "sample_id": 36,
+  "repo": "hugr-lab/mssql-extension",
+  "pr": 32,
+  "sha": "159b732cced4f13c33ebe0652dbd8c58ae99e2ca",
+  "parents": [
+    "1565f4c31117d9f77496555b7ae74c126173d076"
+  ],
+  "committed_at": "2026-01-28T17:38:45Z",
+  "retrieved_at": "2026-12-09T18:08:33.184457+00:00",
+  "files": [
+    {
+      "filename": "specs/023-pool-stats-validation/checklists/requirements.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 37,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/contracts/pool-stats-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 134,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/contracts/settings-api.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 149,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/data-model.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 236,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/plan.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 197,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/quickstart.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 175,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/research.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 192,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 163,
+      "deletions": 0
+    },
+    {
+      "filename": "specs/023-pool-stats-validation/tasks.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 266,
+      "deletions": 0
+    },
+    {
+      "filename": "src/catalog/mssql_catalog.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 1
+    },
+    {
+      "filename": "src/catalog/mssql_transaction.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 1
+    },
+    {
+      "filename": "src/connection/mssql_diagnostic.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 5,
+      "deletions": 0
+    },
+    {
+      "filename": "src/connection/mssql_pool_manager.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 23,
+      "deletions": 0
+    },
+    {
+      "filename": "src/connection/mssql_settings.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0
+    },
+    {
+      "filename": "src/include/catalog/mssql_catalog.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/connection/mssql_pool_manager.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 13,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/connection/mssql_settings.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0
+    },
+    {
+      "filename": "src/include/mssql_secret.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/mssql_storage.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/query/mssql_result_stream.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 1
+    },
+    {
+      "filename": "src/include/tds/tds_connection_pool.hpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0
+    },
+    {
+      "filename": "src/mssql_secret.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 14,
+      "deletions": 3
+    },
+    {
+      "filename": "src/mssql_storage.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 96,
+      "deletions": 23
+    },
+    {
+      "filename": "src/query/mssql_query_executor.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 6,
+      "deletions": 1
+    },
+    {
+      "filename": "src/query/mssql_result_stream.cpp",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 3
+    }
+  ],
+  "pages": 1,
+  "status": "complete"
+}

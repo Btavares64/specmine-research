@@ -1,0 +1,84 @@
+{
+  "sample_id": 2,
+  "repo": "theoden8/webspace_app",
+  "pr": 300,
+  "retrieved_at": "2026-12-09T17:51:14.540318+00:00",
+  "metadata": {
+    "state": "closed",
+    "merged_at": "2026-05-04T13:30:56Z",
+    "changed_files": 7,
+    "commits": 2,
+    "head_sha": "2df2cebe96c93a6d2553500ec391679b0bf928ce"
+  },
+  "files": [
+    {
+      "filename": "lib/main.dart",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 32,
+      "deletions": 4
+    },
+    {
+      "filename": "lib/services/container_isolation_engine.dart",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 22,
+      "deletions": 0
+    },
+    {
+      "filename": "lib/web_view_model.dart",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 20,
+      "deletions": 9
+    },
+    {
+      "filename": "openspec/specs/home-shortcut/spec.md",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "filename": "openspec/specs/incognito-mode/spec.md",
+      "previous_filename": null,
+      "status": "added",
+      "additions": 193,
+      "deletions": 0
+    },
+    {
+      "filename": "test/container_isolation_engine_test.dart",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 68,
+      "deletions": 0
+    },
+    {
+      "filename": "test/web_view_model_test.dart",
+      "previous_filename": null,
+      "status": "modified",
+      "additions": 84,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "c77ed03131fc6065f4036ab6434cef497237a90e",
+      "parents": [
+        "4d5c73ecfc7d195ac49804ca46d4b158dd4854e4"
+      ],
+      "committed_at": "2026-05-04T12:57:25Z"
+    },
+    {
+      "sha": "2df2cebe96c93a6d2553500ec391679b0bf928ce",
+      "parents": [
+        "c77ed03131fc6065f4036ab6434cef497237a90e"
+      ],
+      "committed_at": "2026-05-04T13:05:28Z"
+    }
+  ],
+  "files_complete": true,
+  "commits_complete": true,
+  "stable_head": true,
+  "status": "complete"
+}
